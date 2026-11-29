@@ -257,7 +257,7 @@
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the caching technique and any evidence directly; otherwise dismiss.; title suggests a tool-call-latency/caching technique (lens 2/5).; 11-28: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the caching technique and any evidence directly; otherwise dismiss.; title suggests a tool-call-latency/caching technique (lens 2/5).; 11-28: same (403).; 11-29: same.
 - status: pending
 
 ### https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/
@@ -269,14 +269,14 @@
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the 16-tool crossover finding directly; otherwise dismiss.; title suggests a quantified tool-use-architecture benchmark (lens 3).; 11-28: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the 16-tool crossover finding directly; otherwise dismiss.; title suggests a quantified tool-use-architecture benchmark (lens 3).; 11-28: same (403).; 11-29: same.
 - status: pending
 
 ### https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/
 - title: How to Test LLM State Tracking With a StateBench-Style Deployment Log
 - domain: ai_engineering
 - first_encountered: 2026-11-28
-- last_encountered: 2026-11-28
+- last_encountered: 2026-11-29
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (28 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.

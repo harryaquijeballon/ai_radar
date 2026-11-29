@@ -250,6 +250,7 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-cosmos-institute-ai-agents-trust-reading-list | Reading List: If AI Agents Were Angels | social_science, ai_engineering | accepted | blog.cosmos-institute.org/p/reading-list-if-ai-agents-were-angels |
 | 2026-bastani-graetz-automation-fiscal-pressure | AI, Automation, and Fiscal Pressure | social_science | accepted | arxiv:2611.34234 |
 | 2026-rost-stephany-ai-replace-juniors | Will AI Replace Juniors? How Task Complexity Reduces Automation Risk | social_science | accepted | arxiv:2611.34099 |
 | 2026-khaleti-reasoning-models-auction-bidding | Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding | ai_engineering | accepted | arxiv:2611.34068 |

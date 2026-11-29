@@ -387,12 +387,36 @@
 - title: Miracle or Myth? Assessing the Macroeconomic Productivity Gains from Artificial Intelligence
 - domain: social_science
 - first_encountered: 2026-11-28
-- last_encountered: 2026-11-28
+- last_encountered: 2026-11-29
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; distinct DOI (b524a072-en) from the archived G7 paper (a5319ab5-en) — likely a separate companion paper with a lower TFP estimate per search snippets.
 - surfaced_by: open search (economic growth/productivity lens)
 - action_needed: retry direct fetch in a future run, or have a human confirm the exact publication date and findings directly, and whether it duplicates the archived G7 paper; otherwise dismiss.
+- status: pending
+
+### https://www.oecd.org/en/publications/the-impact-of-artificial-intelligence-on-productivity-distribution-and-growth_8d900037-en.html
+- title: The impact of artificial intelligence on productivity, distribution and growth
+- domain: social_science
+- first_encountered: 2026-11-29
+- last_encountered: 2026-11-29
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.
+- surfaced_by: open search (economic growth/productivity lens)
+- action_needed: retry direct fetch in a future run, or have a human confirm date/findings directly and whether it duplicates the archived G7 or pending "Miracle or Myth" papers; otherwise dismiss.
+- status: pending
+
+### https://conference.nber.org/confer/2026/SI2026/ML/ludwig1.pdf
+- title: NBER Summer Institute 2026 Machine Learning session paper (Ludwig & Mullainathan) on LLM measurement for causal inference
+- domain: social_science
+- first_encountered: 2026-11-29
+- last_encountered: 2026-11-29
+- source_type: academic
+- reason_class: access_or_license_unclear
+- reason: conference.nber.org is a subdomain not on profiles/egress_allowlist.md (only nber.org/www.nber.org/www2.nber.org listed); surfaced via open search on an LLM-measurement validation-sample method for causal estimation, lens 5.
+- surfaced_by: open search (causal inference / AI research methods lens)
+- action_needed: approve conference.nber.org for the allowlist, or have a human read and confirm the method and publication date directly; otherwise dismiss.
 - status: pending
 
 ### https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth
