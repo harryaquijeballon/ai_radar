@@ -363,12 +363,12 @@
 - title: ChatGPT Boosted Consultants' Scores, Not Their Knowledge
 - domain: social_science
 - first_encountered: 2026-11-27
-- last_encountered: 2026-11-28
+- last_encountered: 2026-11-30
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (26 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the study/claim directly; review against lens 1 or 6 if confirmed; otherwise dismiss.; 11-28: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the study/claim directly; review against lens 1 or 6 if confirmed; otherwise dismiss.; 11-28: same (403).; 11-30: same.
 - status: pending
 
 ### https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm
@@ -417,6 +417,18 @@
 - reason: conference.nber.org is a subdomain not on profiles/egress_allowlist.md (only nber.org/www.nber.org/www2.nber.org listed); surfaced via open search on an LLM-measurement validation-sample method for causal estimation, lens 5.
 - surfaced_by: open search (causal inference / AI research methods lens)
 - action_needed: approve conference.nber.org for the allowlist, or have a human read and confirm the method and publication date directly; otherwise dismiss.
+- status: pending
+
+### https://fsi.stanford.edu/news/voters-increasingly-use-ai-political-advisor-new-study-shows-risks
+- title: Voters Increasingly Use AI as a Political Advisor, New Study Shows Risks
+- domain: social_science
+- first_encountered: 2026-11-30
+- last_encountered: 2026-11-30
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: fsi.stanford.edu is not on the egress allowlist; search snippets describe a Stanford-linked study of 36,300 synthetic voter profiles querying five LLMs during Japan's Feb 2026 election, finding policy-stance-driven recommendation bias.
+- surfaced_by: open search (political science / AI governance lens)
+- action_needed: approve fsi.stanford.edu (or the specific page) for the allowlist, or have a human read and confirm the study's methodology, findings, and exact publication date directly; otherwise dismiss.
 - status: pending
 
 ### https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth

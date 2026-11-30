@@ -37,4 +37,4 @@ Read via the arXiv abstract page; this entry reflects the paper's own self-descr
 None yet.
 
 ## Related entries
-None yet.
+- [2026-garciacarrasco-compiling-agent-traces-typed-workflows](2026-garciacarrasco-compiling-agent-traces-typed-workflows.md) — same general "compile recurring agent behavior instead of re-running the full loop" idea, different mechanism (typed-node workflow graph vs. compiled specialist agents) and different evaluation (AppWorld vs. the original 90-scenario benchmark).

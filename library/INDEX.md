@@ -250,6 +250,16 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-liu-ai-overviews-optout | Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out | social_science | accepted | arxiv:2611.37645 |
+| 2026-riedl-weidmann-human-ai-synergy | Quantifying Human-AI Synergy | social_science, ai_engineering | accepted | arxiv:2611.36154 |
+| 2026-fradkin-si-zervas-llm-personalization-routing | The Value of Personalization in Large Language Model Responses | social_science, ai_engineering | accepted | arxiv:2611.37536 |
+| 2026-sarantinos-graded-kilobyte-ai-inference-market | The Graded Kilobyte: Assembling a Commodity Market for AI Inference | social_science, ai_engineering | accepted | arxiv:2611.35740 |
+| 2026-zha-scan-mcp-tool-chain-security | Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools | ai_engineering | accepted | arxiv:2611.36552 |
+| 2026-lieret-swe-sweep-autonomous-bug-finding | SWE-sweep: Can Agents Autonomously Find and Fix Bugs? | ai_engineering | accepted | arxiv:2611.35250 |
+| 2026-waseem-memoryarena-agent-memory-study | Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems | ai_engineering | accepted | arxiv:2611.35997 |
+| 2026-iannone-llm-security-patch-provenance-bias | Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment | ai_engineering, social_science | accepted | arxiv:2611.37680 |
+| 2026-latif-vibe-coding-competence-paradox | Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development | ai_engineering | accepted | arxiv:2611.36449 |
+| 2026-garciacarrasco-compiling-agent-traces-typed-workflows | Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks | ai_engineering | accepted | arxiv:2611.36322 |
 | 2026-cosmos-institute-ai-agents-trust-reading-list | Reading List: If AI Agents Were Angels | social_science, ai_engineering | accepted | blog.cosmos-institute.org/p/reading-list-if-ai-agents-were-angels |
 | 2026-bastani-graetz-automation-fiscal-pressure | AI, Automation, and Fiscal Pressure | social_science | accepted | arxiv:2611.34234 |
 | 2026-rost-stephany-ai-replace-juniors | Will AI Replace Juniors? How Task Complexity Reduces Automation Risk | social_science | accepted | arxiv:2611.34099 |
