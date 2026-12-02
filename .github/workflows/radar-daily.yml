@@ -38,8 +38,54 @@ env:
   RADAR_EVIDENCE_PATH: /tmp/radar/scan-evidence.json
 
 jobs:
+  # 2026-12-02 (docs/ops/2026-12-02-late-schedule-start.md): GitHub now starts
+  # the 04:37 cron 8-18 h late, so an external trigger (a Claude cloud task)
+  # also dispatches the run each morning, and the late cron fire is a backup.
+  # This gate fixes the run date (Europe/London) once, at the start, and skips
+  # a scheduled or full run when both of that day's reports are already on
+  # main, so the second trigger never runs the scan twice. The repository is
+  # public: the shallow clone needs no credentials.
+  gate:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    outputs:
+      run_date: ${{ steps.date.outputs.run_date }}
+      skip: ${{ steps.date.outputs.skip }}
+    steps:
+      - name: Fix the run date and skip a day already delivered
+        id: date
+        env:
+          EVENT: ${{ github.event_name }}
+          MODE: ${{ inputs.mode }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}.git
+        run: |
+          set -eu
+          RUN_DATE="$(TZ=Europe/London date +%F)"
+          echo "run_date=$RUN_DATE" >> "$GITHUB_OUTPUT"
+          SKIP=false
+          if [ "$EVENT" = "schedule" ] || [ "$MODE" = "full" ]; then
+            git clone -q --depth 1 --filter=blob:none --no-checkout "$REPO_URL" "$RUNNER_TEMP/main"
+            if git -C "$RUNNER_TEMP/main" cat-file -e "HEAD:reports/social_science/daily/$RUN_DATE.md" 2>/dev/null \
+               && git -C "$RUNNER_TEMP/main" cat-file -e "HEAD:reports/ai_engineering/daily/$RUN_DATE.md" 2>/dev/null; then
+              SKIP=true
+            fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+          echo "run date $RUN_DATE, event $EVENT, mode ${MODE:-none}, skip $SKIP"
+          if [ "$SKIP" = "true" ]; then
+            echo "::notice title=Radar already delivered::both $RUN_DATE reports are on main; this run is skipped"
+          fi
+
   radar:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
     runs-on: ubuntu-26.04   # pinned 2026-11-09 (plan 2026-11-09-001 U4); was ubuntu-latest, which moved to 26.04 unannounced
+    env:
+      # Every script's "today" (lib_radar.london_today) and the model's clock
+      # use the date fixed by the gate, so a run that crosses midnight is
+      # judged against the day it started.
+      RADAR_RUN_DATE: ${{ needs.gate.outputs.run_date }}
+      TZ: Europe/London
     timeout-minutes: 120   # sized for two full attempts, each with one repair pass
     steps:
       - name: Guard auth boundary (R32)

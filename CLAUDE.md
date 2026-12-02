@@ -62,7 +62,7 @@ If any answer is unclear, stop and ask the user.
 - **ai-engineering-radar** (live): `/ai-engineering-radar <urls>`, or ask naturally — "save this engineering post", "run the AI engineering scan". Same contract; reports under `reports/ai_engineering/daily/`.
 - Batch ingestion for either domain: drop a list file (one URL per line) in `inbox/`; processing is line-annotated and safely resumable (engine P5).
 - Every interactive run starts with the engine's clean-base check (`python3 scripts/validators/check_clean_base.py`); on `ABORT`, stop and let the user resolve.
-- The unattended daily run (both domains) is **live**: activated 2026-07-23 per the gate in `docs/ops/2026-07-23-v2-feasibility.md`, scheduled at 04:37 UTC (05:37 London in summer, 04:37 in winter — GitHub cron is UTC-only; see `docs/ops/2026-07-27-scheduled-delivery-incident.md`).
+- The unattended daily run (both domains) is **live**: activated 2026-07-23 per the gate in `docs/ops/2026-07-23-v2-feasibility.md`, scheduled at 04:37 UTC (05:37 London in summer, 04:37 in winter — GitHub cron is UTC-only; see `docs/ops/2026-07-27-scheduled-delivery-incident.md`). GitHub now starts that cron hours late, so since 2026-12-02 a Claude Code cloud scheduled task also dispatches the run (`mode=full`) at 04:40 UTC; a gate job skips whichever trigger comes second (`docs/ops/2026-12-02-late-schedule-start.md`).
 
 ## Workflow
 

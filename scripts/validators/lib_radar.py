@@ -14,6 +14,7 @@ Python 3.9+ standard library only.
 from __future__ import annotations
 
 import datetime
+import os
 import re
 import sys
 from typing import Callable, Dict, Iterator, List, Optional, Tuple
@@ -81,8 +82,22 @@ def london_now(now_utc: Optional[datetime.datetime] = None) -> datetime.datetime
     return now_utc.astimezone(LONDON)
 
 
+RUN_DATE_ENV = "RADAR_RUN_DATE"
+
+
 def london_today(now_utc: Optional[datetime.datetime] = None) -> datetime.date:
-    """Today's date in Europe/London — the only 'today' any validator uses."""
+    """Today's date in Europe/London — the only 'today' any validator uses.
+    The unattended workflow fixes the run date when the job starts and
+    exports it as RADAR_RUN_DATE, so a run that crosses midnight is still
+    judged against the day it started (2026-12-01: a run started 23:01).
+    An injected `now_utc` (tests) or a malformed value ignores it."""
+    if now_utc is None:
+        pinned = os.environ.get(RUN_DATE_ENV, "")
+        if ISO_DATE_RE.match(pinned):
+            try:
+                return datetime.date.fromisoformat(pinned)
+            except ValueError:
+                pass
     return london_now(now_utc).date()
 
 

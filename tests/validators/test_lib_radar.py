@@ -187,6 +187,20 @@ class TestLondonDates(unittest.TestCase):
         london = lib_radar.london_now(self.utc(2026, 3, 29, 9, 7))
         self.assertEqual((london.hour, london.minute), (10, 7))
 
+    def test_pinned_run_date_wins_over_the_clock(self):
+        """2026-12-02: the workflow fixes the run date at job start, so a run
+        that crosses midnight is judged against the day it started."""
+        from unittest import mock
+        with mock.patch.dict(os.environ, {lib_radar.RUN_DATE_ENV: "2026-12-01"}):
+            self.assertEqual(lib_radar.london_today(), datetime.date(2026, 12, 1))
+            # An injected clock (tests) ignores the pin.
+            self.assertEqual(lib_radar.london_today(self.utc(2026, 1, 22, 23, 30)),
+                             datetime.date(2026, 1, 22))
+        for bad in ("", "2026-13-01", "tomorrow", "2026-12-01; rm"):
+            with mock.patch.dict(os.environ, {lib_radar.RUN_DATE_ENV: bad}):
+                self.assertEqual(lib_radar.london_today(),
+                                 lib_radar.london_now().date())
+
     def test_fall_back_transition_day(self):
         # DST ends 25 October 2026, 01:00 UTC. 10:07 London is 10:07 UTC again.
         london = lib_radar.london_now(self.utc(2026, 10, 25, 10, 7))

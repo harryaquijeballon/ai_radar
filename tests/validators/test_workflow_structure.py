@@ -49,6 +49,24 @@ class TestWorkflowStructure(unittest.TestCase):
         self.assertEqual(sum(1 for line in active if line.startswith("- cron:")), 1)
         self.assertIn("workflow_dispatch:", active)
 
+    def test_gate_fixes_run_date_and_skips_a_delivered_day(self):
+        """2026-12-02: the cron fires 8-18 h late, so a cloud task also
+        dispatches the run. A gate job fixes the London run date once and
+        skips a scheduled or full run when both of that day's reports are on
+        main; test modes (dry-run, no-push) never skip."""
+        gate = self.text.split("\n  gate:\n")[1].split("\n  radar:\n")[0]
+        self.assertIn("TZ=Europe/London date +%F", gate)
+        self.assertIn('[ "$EVENT" = "schedule" ] || [ "$MODE" = "full" ]', gate)
+        for domain in ("social_science", "ai_engineering"):
+            self.assertIn("HEAD:reports/%s/daily/$RUN_DATE.md" % domain, gate)
+        self.assertNotIn("token", gate.lower())
+        self.assertNotIn("uses:", gate)
+        radar = self.text.split("\n  radar:\n")[1]
+        self.assertTrue(radar.startswith("    needs: gate\n"
+                                         "    if: needs.gate.outputs.skip != 'true'\n"))
+        self.assertIn("RADAR_RUN_DATE: ${{ needs.gate.outputs.run_date }}", radar)
+        self.assertIn("TZ: Europe/London", radar)
+
     def test_every_checkout_disables_credential_persistence_r49(self):
         checkouts = self.text.count("uses: actions/checkout@")
         self.assertEqual(checkouts, 2)  # attempt 1 + attempt 2
