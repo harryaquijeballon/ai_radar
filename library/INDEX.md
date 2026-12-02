@@ -250,6 +250,19 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-zhang-xu-capability-lead-worth | What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier | social_science | accepted | arxiv:2612.00902 |
+| 2026-chopra-generative-ai-effort-opacity | Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work | social_science, ai_engineering | accepted | arxiv:2612.00544 |
+| 2026-mollick-organizational-ai-gap | The Organizational AI Gap | social_science, ai_engineering | accepted | oneusefulthing.org/p/the-organizational-ai-gap |
+| 2026-allenai-dr-tulu2-deep-research-agent | DR Tulu 2 | ai_engineering | accepted | huggingface.co/blog/allenai/dr-tulu2 |
+| 2026-ibmresearch-cuga-vakra-harness-config | Harness Engineering Through Configuration: What VAKRA Taught CUGA | ai_engineering | accepted | huggingface.co/blog/ibm-research/cuga-lessons-from-vakra |
+| 2026-deepmind-antigravity-citation-verification | Accurate scientific data curation and citation verification with Google Antigravity | ai_engineering | accepted | deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity |
+| 2026-zeng-freehand-bitter-lesson-harnesses | Freehand: The Bitter Lesson Comes to Agent Harnesses | ai_engineering | accepted | arxiv:2612.02442 |
+| 2026-chen-green-ci-swallowed-errors | Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | ai_engineering | accepted | arxiv:2612.02421 |
+| 2026-chumchal-autonomous-issue-to-merge-production | Measuring an Autonomous Issue-to-Merge Pipeline in Production | ai_engineering | accepted | arxiv:2612.01448 |
+| 2026-akarma-execution-bound-authorization-agents | Execution-Bound Authorization for Delegated AI Agents | ai_engineering | accepted | arxiv:2612.00103 |
+| 2026-song-swan-speculative-tool-execution | Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents | ai_engineering | accepted | arxiv:2612.00940 |
+| 2026-kaissis-holzl-mighty-models-terrible-teammates | Mighty Models, Terrible Teammates | ai_engineering | accepted | arxiv:2612.01514 |
+| 2026-leal-budget-forcing-fails | When Budget Forcing Fails: Forced "Wait" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise | ai_engineering | accepted | arxiv:2612.02436 |
 | 2026-liu-ai-overviews-optout | Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out | social_science | accepted | arxiv:2611.37645 |
 | 2026-riedl-weidmann-human-ai-synergy | Quantifying Human-AI Synergy | social_science, ai_engineering | accepted | arxiv:2611.36154 |
 | 2026-fradkin-si-zervas-llm-personalization-routing | The Value of Personalization in Large Language Model Responses | social_science, ai_engineering | accepted | arxiv:2611.37536 |

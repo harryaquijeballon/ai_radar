@@ -327,7 +327,7 @@
 - title: AI Math Proofs Aren't Knowledge Until Someone Explains Them
 - domain: social_science, ai_engineering
 - first_encountered: 2026-11-24
-- last_encountered: 2026-11-28
+- last_encountered: 2026-12-02
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date, but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -363,12 +363,12 @@
 - title: ChatGPT Boosted Consultants' Scores, Not Their Knowledge
 - domain: social_science
 - first_encountered: 2026-11-27
-- last_encountered: 2026-11-30
+- last_encountered: 2026-12-02
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (26 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the study/claim directly; review against lens 1 or 6 if confirmed; otherwise dismiss.; 11-28: same (403).; 11-30: same.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the study/claim directly; review against lens 1 or 6 if confirmed; otherwise dismiss.; 11-28: same (403).; 11-30: same.; 12-02: same.
 - status: pending
 
 ### https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm
