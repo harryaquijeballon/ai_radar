@@ -68,4 +68,4 @@ If any answer is unclear, stop and ask the user.
 
 - Work follows the implementation units in `docs/plans/`. Commit and push at the end of each approved unit so the user can review the markdown files and Mermaid diagrams on GitHub.
 - Never continue past a unit's review checkpoint without the user's explicit approval.
-- Write a delta handover for HDAI in docs/hdai/ every week, and whenever a session builds new agentic-engineering knowledge.
+- Write a delta handover for HDAI in docs/hdai/ every week, and whenever a session builds new agentic-engineering knowledge. **Due every Monday** (one delta per calendar week, even a short one in a quiet week), covering the previous handover's `repo_head_at_writing` to the current HEAD; format in `docs/hdai/README.md`. The Monday reminder issue ("Weekly HDAI handover due", `.github/workflows/handover-reminder.yml`) names the next number and range. At the start of every interactive session, check whether a delta is overdue (newest file in `docs/hdai/` dated before this week's Monday) and write it before other work unless the user says otherwise.

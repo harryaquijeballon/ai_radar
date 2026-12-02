@@ -2,7 +2,7 @@
 #
 # Every Monday: derive the week's digest from the repository (delivered and
 # missed days, write-ups, scan effort, review queue) and, when the newest
-# HDAI handover is at least 7 days old, post it as an issue assigned to the
+# HDAI handover is dated before this week's Monday, post it as an issue assigned to the
 # repository owner. An open reminder gets a comment instead of a second
 # issue. No model runs here and no secret is used; the digest holds derived
 # facts only (scripts/make_weekly_digest.py).

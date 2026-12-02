@@ -86,7 +86,8 @@ class TestWeeklyDigest(OuterLoopCase):
                      "radar: daily run %s%s" % (day, trailers))
         self.write("docs/ops/2026-11-11-some-incident.md", "x")
         self.write("docs/ops/2026-11-14-queue-triage-sheet.md", "x")
-        self.write("docs/hdai/2026-11-09_handover_003_delta.md", "x")
+        self.write("docs/hdai/2026-11-09_handover_003_delta.md",
+                   "---\nrepo_head_at_writing: main @ 3f9647f\n---\n")
         self.write("docs/hdai/README.md", "x")
 
     def test_digest_and_due(self):
@@ -100,15 +101,23 @@ class TestWeeklyDigest(OuterLoopCase):
         self.assertIn("| scan turns (median) | 130 over 2 runs |", digest)
         self.assertIn("| scan cost (total, USD) | 7.75 over 2 runs |", digest)
         self.assertIn("| review queue, pending | 3 |", digest)
-        self.assertIn("(handover 004)", digest)
+        self.assertIn("(handover 004, covering `3f9647f..HEAD`), due Monday "
+                      "2026-11-16.", digest)
         self.assertIn("- [x] 2026-11-11 had no delivered run: write-up "
                       "`docs/ops/2026-11-11-some-incident.md`", digest)
         # A dated document that is not an incident record is no write-up.
         self.assertIn("- [ ] 2026-11-14 had no delivered run: no write-up",
                       digest)
 
-    def test_not_due_within_a_week(self):
+    def test_not_due_once_written_this_week(self):
+        """Weekly by calendar week (HDAI request 2026-12-02): a handover
+        dated on or after this week's Monday clears it; one from last
+        Saturday does not."""
         self.write("docs/hdai/2026-11-14_handover_004_delta.md", "x")
+        digest, due = mwd.build_digest(self.ws, TODAY)
+        self.assertTrue(due)
+        self.assertIn("(handover 005), due Monday 2026-11-16.", digest)
+        self.write("docs/hdai/2026-11-16_handover_005_delta.md", "x")
         digest, due = mwd.build_digest(self.ws, TODAY)
         self.assertFalse(due)
         self.assertIn("| handover due | no |", digest)

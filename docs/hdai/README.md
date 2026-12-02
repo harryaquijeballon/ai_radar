@@ -12,12 +12,13 @@ Project short name: `AIRADAR`. IDs follow `HDAI-AIRADAR-<NNN>`, numbered in sequ
 | HDAI-AIRADAR-002 | 2026-10-16 | delta | [2026-10-16_handover_002_delta.md](2026-10-16_handover_002_delta.md) |
 | HDAI-AIRADAR-003 | 2026-11-09 | delta | [2026-11-09_handover_003_delta.md](2026-11-09_handover_003_delta.md) |
 | HDAI-AIRADAR-004 | 2026-11-10 | delta | [2026-11-10_handover_004_delta.md](2026-11-10_handover_004_delta.md) |
+| HDAI-AIRADAR-005 | 2026-12-02 | delta | [2026-12-02_handover_005_delta.md](2026-12-02_handover_005_delta.md) |
 
 Add one row per handover, newest last.
 
 ## When to write one
 
-- **Weekly:** a delta handover covering the past week.
+- **Weekly:** a delta handover covering the past week, due every Monday (one per calendar week), from the previous handover's `repo_head_at_writing` to the current HEAD. The Monday reminder issue names the next number and range.
 - **Out of cycle:** whenever a session builds new agentic-engineering knowledge, such as an incident, a new guardrail, or a design decision about agents or the harness.
 - **Quiet week:** still write the delta. Say that nothing new was learned and give the metrics, the same way the radar reports a quiet day.
 
