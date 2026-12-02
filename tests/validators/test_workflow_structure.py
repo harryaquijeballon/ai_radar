@@ -209,6 +209,23 @@ class TestWorkflowStructure(unittest.TestCase):
         self.assertIn('--queue-restored-log "$RUNNER_TEMP/radar-private/'
                       'queue-restored.txt"', summary)
 
+    def test_rejection_log_normalised_before_every_validation(self):
+        """2026-12-01 red run: the rejection log is put back to its base text
+        plus the run's new rows before each validation, and the summary
+        reads the normaliser's report."""
+        steps = self.text.split("      - name: ")
+        validating = [s for s in steps if "run_delivery.py\" validate" in s]
+        self.assertEqual(len(validating), 3)
+        for step in validating:
+            self.assertIn("normalize_rejection_log.py", step)
+            self.assertLess(step.index("normalize_rejection_log.py"),
+                            step.index("run_delivery.py\" validate"))
+            self.assertIn('--report-out "$RUNNER_TEMP/radar-private/'
+                          'rejections-restored.txt"', step)
+        summary = self.text.split("Job summary (always")[1].split("- name:")[0]
+        self.assertIn('--rejections-restored-log "$RUNNER_TEMP/radar-private/'
+                      'rejections-restored.txt"', summary)
+
     def test_coverage_floors_gate_every_scan_validation(self):
         """Plan 2026-11-09-001 U7: every validation of a scan passes that
         scan's own transcript, so a run below the floors is not delivered."""

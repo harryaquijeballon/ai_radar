@@ -67,6 +67,9 @@ Procedure:
    `reviews/source_proposals/`, `reviews/deferred_candidates/`. Never touch
    `inbox/`, `profiles/`, `engine/`, `.claude/`, `scripts/`, `tests/`,
    `.github/`, or `.git/`. Never run git — the harness owns commit and push.
+   `library/rejections.md` is append-only: add each rejection as a new row
+   dated today at the very end of the file, and never edit, move or delete
+   an existing row (the harness restores any other change).
 6. Mandatory ending order: when both scans are otherwise complete, FIRST
    write the scan-evidence artifact to the path in `$RADAR_EVIDENCE_PATH`
    (real counts from the completed scans), THEN write the two daily

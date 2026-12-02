@@ -109,7 +109,7 @@ Checked against `INDEX.md` and `rejections.md` before any disposition:
 
 ## rejections.md — dated log
 
-One line per rejection, newest last:
+One line per rejection, newest last. The log is append-only: a new row goes at the very end, dated the day it was written, and existing rows are never edited, moved or deleted. In the unattended run the harness enforces this: any other change is put back to the base text before validation, keeping only new rows dated the run date.
 
 ```markdown
 | date | source | reason |

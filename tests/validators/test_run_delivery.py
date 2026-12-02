@@ -753,6 +753,31 @@ class TestSummarizeOutputs(DeliveryBase):
         result = subprocess.run(base_args, capture_output=True, text=True)
         self.assertNotIn("queue fields restored", result.stdout)
 
+    def test_summarize_counts_rejection_log_restorations(self):
+        """2026-12-01 red run: the rejection-log normaliser's derived report
+        becomes a row; a missing report means zero; no flag means no row."""
+        workspace, pristine, _ = self.setup_run()
+        report = workspace + "-rejections-restored.txt"
+        base_args = [sys.executable, SCRIPT, "summarize",
+                     "--workspace", workspace, "--pristine", pristine,
+                     "--mode", "no-push", "--model1", "success",
+                     "--validate1", "pass", "--base", "origin/main",
+                     "--run-date", RUN_DATE]
+        result = subprocess.run(base_args + ["--rejections-restored-log", report],
+                                capture_output=True, text=True)
+        self.assertIn("| rejection log restored by harness | 0 |", result.stdout)
+        with open(report, "w", encoding="utf-8") as handle:
+            handle.write("RESTORED library/rejections.md kept_new_rows=1 "
+                         "dropped_lines=2 base_lines_changed=1 at 213\n"
+                         "garbage line\n")
+        result = subprocess.run(base_args + ["--rejections-restored-log", report],
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("| rejection log restored by harness | 1 (new rows kept 1, "
+                      "base lines put back 1) |", result.stdout)
+        result = subprocess.run(base_args, capture_output=True, text=True)
+        self.assertNotIn("rejection log restored", result.stdout)
+
     def test_summarize_counts_entry_guard_blocks(self):
         """Plan 2026-11-09-001 U7b: blocked duplicate writes become a count
         row; guard faults get their own row only when there are any."""

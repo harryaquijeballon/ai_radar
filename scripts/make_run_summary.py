@@ -161,7 +161,7 @@ def build_summary(workspace: str, base_ref: str, git_dir, run_date: datetime.dat
                   evidence_path: str = None, coverage=False,
                   queue_restored=None, repair_outcome=None,
                   entry_guard=None, effort=None, findings=None,
-                  finish_guard=None) -> str:
+                  finish_guard=None, rejections_restored=None) -> str:
     """`coverage` is False when not measured (no rows), None when the
     execution log was unavailable, else the U12 coverage record.
     `queue_restored` is the number of grow-only queue fields the harness
@@ -172,7 +172,9 @@ def build_summary(workspace: str, base_ref: str, git_dir, run_date: datetime.dat
     guard log was not given (no rows). `effort` is the record from
     run_metrics.evaluate (scan turns, cost, duration, alarms), or None when
     the scan transcript was unavailable (no rows). `findings` is a list of
-    (stage label, [(rule id, count)]); a stage without findings has no row."""
+    (stage label, [(rule id, count)]); a stage without findings has no row.
+    `rejections_restored` is (times restored, new rows kept, base lines put
+    back) from normalize_rejection_log.py, or None when it did not run."""
     added, modified, provisional, rejections = _entry_change_counts(
         workspace, base_ref, git_dir)
     deferred_total, deferred_by_class = _new_queue_records(
@@ -217,6 +219,11 @@ def build_summary(workspace: str, base_ref: str, git_dir, run_date: datetime.dat
     if queue_restored is not None:
         lines.append("| queue fields restored by harness | %d |"
                      % int(queue_restored))
+    if rejections_restored is not None:
+        times, kept, put_back = (int(v) for v in rejections_restored)
+        lines.append("| rejection log restored by harness | %d%s |" % (
+            times, " (new rows kept %d, base lines put back %d)" % (kept, put_back)
+            if times else ""))
     if entry_guard is not None:
         if len(entry_guard) > 2:
             lines.append("| entry writes checked by harness guard | %d |"

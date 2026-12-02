@@ -346,6 +346,11 @@ def classify_repair(revalidate_verdict, before_path, after_path):
     return "no_progress" if after == before else "partial"
 
 
+_REJECTIONS_RESTORED_RE = re.compile(
+    r"^RESTORED library/rejections\.md kept_new_rows=(\d+) dropped_lines=\d+ "
+    r"base_lines_changed=(\d+)")
+
+
 def cmd_summarize(args) -> int:
     import make_run_summary as mrs
     run_date = (lib_radar.parse_iso_date(args.run_date)
@@ -379,6 +384,19 @@ def cmd_summarize(args) -> int:
             with open(args.queue_restored_log, encoding="utf-8") as handle:
                 queue_restored = sum(1 for line in handle
                                      if line.startswith("RESTORED "))
+    # 2026-12-01 red run: rejection-log restorations by the normaliser
+    # (derived counts only; absent file = nothing restored).
+    rejections_restored = None
+    if args.rejections_restored_log is not None:
+        rejections_restored = [0, 0, 0]
+        if os.path.isfile(args.rejections_restored_log):
+            with open(args.rejections_restored_log, encoding="utf-8") as handle:
+                for line in handle:
+                    match = _REJECTIONS_RESTORED_RE.match(line)
+                    if match:
+                        rejections_restored[0] += 1
+                        rejections_restored[1] += int(match.group(1))
+                        rejections_restored[2] += int(match.group(2))
     # Plan 2026-11-09-001 U7b: duplicate entry writes the guard blocked
     # during the model step, and the guard's own faults (it fails open).
     entry_guard = None
@@ -417,6 +435,7 @@ def cmd_summarize(args) -> int:
         commit, args.oauth_ready == "true", artifacts_note=incomplete,
         evidence_path=args.evidence, coverage=coverage,
         queue_restored=queue_restored, entry_guard=entry_guard,
+        rejections_restored=rejections_restored,
         effort=effort, finish_guard=finish_guard,
         findings=[(label, rule_counts(path)) for label, path in (
             ("attempt 1", args.violations_before),
@@ -508,6 +527,9 @@ def main() -> int:
     p_summarize.add_argument("--queue-restored-log", default=None,
                              help="normalize_queue_appends.py report (U3 "
                                   "summary row); omit to skip the row")
+    p_summarize.add_argument("--rejections-restored-log", default=None,
+                             help="normalize_rejection_log.py report "
+                                  "(summary row); omit to skip the row")
     p_summarize.add_argument("--violations-attempt2", default=None,
                              help="findings at attempt 2's validation (U9 "
                                   "summary row)")
