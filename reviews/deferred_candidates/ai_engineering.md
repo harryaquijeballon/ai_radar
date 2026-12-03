@@ -192,7 +192,7 @@
 - title: How to Plan Retries for Multi-Agent Workflows Before You Write Code
 - domain: ai_engineering
 - first_encountered: 2026-11-24
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date, but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -204,7 +204,7 @@
 - title: Shuffle the Questions to Catch an LLM That Memorized Its Benchmark
 - domain: ai_engineering
 - first_encountered: 2026-11-26
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted but the article page returned HTTP 403, so claims can't be traced to source text; title suggests a benchmark-contamination detection technique (lens 4).
@@ -216,7 +216,7 @@
 - title: A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans
 - domain: ai_engineering
 - first_encountered: 2026-11-26
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted but the article page returned HTTP 403, so claims can't be traced to source text; title suggests a quantified LLM-judge-of-judge validity result (lens 4).
@@ -228,7 +228,7 @@
 - title: What a 90% Prompt Cache Hit Rate Hides About Attention Work
 - domain: ai_engineering
 - first_encountered: 2026-11-24
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date, but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -240,7 +240,7 @@
 - title: The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words
 - domain: ai_engineering
 - first_encountered: 2026-11-24
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date, but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -252,7 +252,7 @@
 - title: Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.
 - domain: ai_engineering
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
@@ -264,7 +264,7 @@
 - title: Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover
 - domain: ai_engineering
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
@@ -276,7 +276,7 @@
 - title: How to Test LLM State Tracking With a StateBench-Style Deployment Log
 - domain: ai_engineering
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (28 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -312,7 +312,7 @@
 - title: GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity
 - domain: ai_engineering
 - first_encountered: 2026-11-30
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (30 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -336,10 +336,34 @@
 - title: Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline
 - domain: ai_engineering
 - first_encountered: 2026-12-02
-- last_encountered: 2026-12-02
+- last_encountered: 2026-12-03
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/authors/date (1 Dec 2026), but the article page returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the pipeline technique directly; review against lens 8 if confirmed; otherwise dismiss.; by the Angela/Kezhan Shi RAG series author trail already represented here.
+- status: pending
+
+### https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/
+- title: A More Accurate AI Video Detector Missed Twice as Many Audio Fakes
+- domain: ai_engineering, social_science
+- first_encountered: 2026-12-03
+- last_encountered: 2026-12-03
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (2 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the detection-tradeoff findings directly; review against lens 4 (ai_engineering) or lens 7 (social_science, misinformation) if confirmed; otherwise dismiss.
+- status: pending
+
+### https://huggingface.co/blog/servicenow/eva-bench-multilingual
+- title: EVA-Bench Goes Multilingual: What English Scores Don't Tell You
+- domain: ai_engineering
+- first_encountered: 2026-12-03
+- last_encountered: 2026-12-03
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: huggingface.co is allowlisted and the blog index shows this title/date (2 Dec 2026, ServiceNow-AI), but the post's own page returned HTTP 404 at the indexed path, so claims can't be traced to source text.
+- surfaced_by: watchlist:huggingface-blog
+- action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.
 - status: pending

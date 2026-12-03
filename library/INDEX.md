@@ -263,6 +263,12 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-song-swan-speculative-tool-execution | Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents | ai_engineering | accepted | arxiv:2612.00940 |
 | 2026-kaissis-holzl-mighty-models-terrible-teammates | Mighty Models, Terrible Teammates | ai_engineering | accepted | arxiv:2612.01514 |
 | 2026-leal-budget-forcing-fails | When Budget Forcing Fails: Forced "Wait" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise | ai_engineering | accepted | arxiv:2612.02436 |
+| 2026-anthropic-wellbeing-ai-use-study | Wellbeing and AI use: A study of 2,000 Claude users | social_science | accepted | anthropic.com/research/wellbeing-ai-use |
+| 2026-allenai-molmoweb2-visual-web-agents | MolmoWeb 2: Advancing Open Visual Web Agents with Reinforcement Learning | ai_engineering | accepted | huggingface.co/blog/allenai/molmoweb2 |
+| 2026-tan-harness-advantage-leaderboard-audit | Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench | ai_engineering | accepted | arxiv:2612.00693 |
+| 2026-gandhi-code-slop-long-horizon-agents | Evaluating Code Slop in Long-Horizon Coding Agents | ai_engineering | accepted | arxiv:2612.01914 |
+| 2026-jiang-skill-uptake-utility-audit | From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents | ai_engineering | accepted | arxiv:2612.01715 |
+| 2026-langchain-fine-tuning-docs-agent-traces | Fine-tuning an open model on our docs agent's traces | ai_engineering | accepted | langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces |
 | 2026-liu-ai-overviews-optout | Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out | social_science | accepted | arxiv:2611.37645 |
 | 2026-riedl-weidmann-human-ai-synergy | Quantifying Human-AI Synergy | social_science, ai_engineering | accepted | arxiv:2611.36154 |
 | 2026-fradkin-si-zervas-llm-personalization-routing | The Value of Personalization in Large Language Model Responses | social_science, ai_engineering | accepted | arxiv:2611.37536 |
