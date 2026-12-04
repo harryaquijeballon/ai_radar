@@ -637,6 +637,15 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-chen-rerankers-cascade-rag | When Rerankers Work Together: Reranking without Joint Training | ai_engineering | accepted | arxiv:2611.33844 |
 | 2026-teja-reust-reliable-user-simulation | Reliable User Simulation in Complex Multi-Step Workflows | ai_engineering | accepted | arxiv:2611.34044 |
 | 2026-xu-meterrouter-budget-routing | MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems | ai_engineering | accepted | arxiv:2611.34327 |
+| 2026-anthropic-honeytoken-agent-containment | Containing AI agents with honeytokens | ai_engineering | accepted | www.anthropic.com/research/honeytokens |
+| 2026-anthropic-logic-bugs-agentic-code-review | Finding logic bugs without general-purpose bug oracles | ai_engineering | accepted | www.anthropic.com/research/finding-logic-bugs |
+| 2026-he-yu-agent-control-as-code | Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance | ai_engineering | accepted | arxiv:2612.03493 |
+| 2026-hu-code-as-orchestration-system | Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts | ai_engineering | accepted | arxiv:2612.03504 |
+| 2026-openai-how-we-measure-alignment | How we measure alignment | ai_engineering | accepted | openai.com/index/how-we-measure-alignment |
+| 2026-zeltyn-agmentor-trace-comparison | Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems | ai_engineering | accepted | arxiv:2612.04118 |
+| 2026-cosmos-institute-ai-human-judgment-winners | AI for Human Judgment: The Winners | social_science, ai_engineering | accepted | blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners |
+| 2026-epoch-ai-image-detection-accuracy | People spot AI-generated images from recent models 54% of the time, close to chance | social_science | accepted | epoch.ai/data-insights/ai-image-detection-accuracy |
+| 2026-zhu-gu-lupo-multilingual-ai-content-production | Multilingual Content Production with AI Assistance | social_science | accepted | arxiv:2612.03978 |
 | 2026-davis-ferroscope-c-to-rust | Cross-Layer Characterization and AI-Assisted Diagnosis of C-to-Rust Performance | ai_engineering | accepted | arxiv:2611.33490 |
 | 2026-phan-mine-prompt-injection-defense | MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance | ai_engineering | accepted | arxiv:2611.34188 |
 | 2026-hubers-lexi-legal-due-diligence | From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence | ai_engineering | provisional | arxiv:2611.34120 |

@@ -192,7 +192,7 @@
 - title: How to Plan Retries for Multi-Agent Workflows Before You Write Code
 - domain: ai_engineering
 - first_encountered: 2026-11-24
-- last_encountered: 2026-12-03
+- last_encountered: 2026-12-04
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date, but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -360,10 +360,22 @@
 - title: EVA-Bench Goes Multilingual: What English Scores Don't Tell You
 - domain: ai_engineering
 - first_encountered: 2026-12-03
-- last_encountered: 2026-12-03
+- last_encountered: 2026-12-04
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: huggingface.co is allowlisted and the blog index shows this title/date (2 Dec 2026, ServiceNow-AI), but the post's own page returned HTTP 404 at the indexed path, so claims can't be traced to source text.
 - surfaced_by: watchlist:huggingface-blog
-- action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.
+- action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.; 12-04: same (404).
+- status: pending
+
+### https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/
+- title: AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API
+- domain: ai_engineering
+- first_encountered: 2026-12-04
+- last_encountered: 2026-12-04
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (3 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the trimming-vs-summarization comparison directly; review against lens 2 if confirmed; otherwise dismiss.
 - status: pending
