@@ -649,3 +649,9 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-davis-ferroscope-c-to-rust | Cross-Layer Characterization and AI-Assisted Diagnosis of C-to-Rust Performance | ai_engineering | accepted | arxiv:2611.33490 |
 | 2026-phan-mine-prompt-injection-defense | MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance | ai_engineering | accepted | arxiv:2611.34188 |
 | 2026-hubers-lexi-legal-due-diligence | From Data Room to Report: End-to-End AI Support for M&A Legal Due Diligence | ai_engineering | provisional | arxiv:2611.34120 |
+| 2026-mastouri-langgraph-multiagent-claims | Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems | ai_engineering | accepted | arxiv:2612.05071 |
+| 2026-pan-harnesstax-coding-agents | HarnessTax: How Much Does the Harness Matter for Coding Agents? | ai_engineering | accepted | arxiv:2612.05657 |
+| 2026-desai-dont-over-engineer-it | Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It | ai_engineering | accepted | arxiv:2612.04613 |
+| 2026-lou-qiu-death-of-academic-conference | The Death of the Academic Conference | social_science, ai_engineering | accepted | blog.cosmos-institute.org/p/the-death-of-the-academic-conference |
+| 2026-mokski-sarkar-frontier-intelligence-demand | The Demand for Frontier Intelligence | social_science | accepted | openai.com/index/the-demand-for-frontier-intelligence |
+| 2026-dewettinck-product-level-debiased-ml | From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data | social_science | accepted | arxiv:2612.05850 |

@@ -336,7 +336,7 @@
 - title: Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline
 - domain: ai_engineering
 - first_encountered: 2026-12-02
-- last_encountered: 2026-12-03
+- last_encountered: 2026-12-05
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/authors/date (1 Dec 2026), but the article page returned HTTP 403, so claims can't be traced to source text.
@@ -344,16 +344,40 @@
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the pipeline technique directly; review against lens 8 if confirmed; otherwise dismiss.; by the Angela/Kezhan Shi RAG series author trail already represented here.
 - status: pending
 
+### https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/
+- title: AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API
+- domain: ai_engineering
+- first_encountered: 2026-12-04
+- last_encountered: 2026-12-05
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (3 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the trimming-vs-summarization comparison directly; review against lens 2 if confirmed; otherwise dismiss.; 12-05: same (403).
+- status: pending
+
 ### https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/
 - title: A More Accurate AI Video Detector Missed Twice as Many Audio Fakes
 - domain: ai_engineering, social_science
 - first_encountered: 2026-12-03
-- last_encountered: 2026-12-03
+- last_encountered: 2026-12-05
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (2 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the detection-tradeoff findings directly; review against lens 4 (ai_engineering) or lens 7 (social_science, misinformation) if confirmed; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/
+- title: Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU
+- domain: ai_engineering
+- first_encountered: 2026-12-05
+- last_encountered: 2026-12-05
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (4 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the RAG/document-chatbot build pattern directly; review against lens 8 if confirmed; otherwise dismiss.
 - status: pending
 
 ### https://huggingface.co/blog/servicenow/eva-bench-multilingual
@@ -366,16 +390,4 @@
 - reason: huggingface.co is allowlisted and the blog index shows this title/date (2 Dec 2026, ServiceNow-AI), but the post's own page returned HTTP 404 at the indexed path, so claims can't be traced to source text.
 - surfaced_by: watchlist:huggingface-blog
 - action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.; 12-04: same (404).
-- status: pending
-
-### https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/
-- title: AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API
-- domain: ai_engineering
-- first_encountered: 2026-12-04
-- last_encountered: 2026-12-04
-- source_type: commentary
-- reason_class: access_or_license_unclear
-- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (3 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
-- surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the trimming-vs-summarization comparison directly; review against lens 2 if confirmed; otherwise dismiss.
 - status: pending
