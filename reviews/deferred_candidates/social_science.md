@@ -363,7 +363,7 @@
 - title: ChatGPT Boosted Consultants' Scores, Not Their Knowledge
 - domain: social_science
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-03
+- last_encountered: 2026-12-06
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (26 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -387,7 +387,7 @@
 - title: Miracle or Myth? Assessing the Macroeconomic Productivity Gains from Artificial Intelligence
 - domain: social_science
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-05
+- last_encountered: 2026-12-06
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; distinct DOI (b524a072-en) from the archived G7 paper (a5319ab5-en) — likely a separate companion paper with a lower TFP estimate per search snippets.
@@ -399,7 +399,7 @@
 - title: The impact of artificial intelligence on productivity, distribution and growth
 - domain: social_science
 - first_encountered: 2026-11-29
-- last_encountered: 2026-11-29
+- last_encountered: 2026-12-06
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.

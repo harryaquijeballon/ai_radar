@@ -251,6 +251,7 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-zhang-xu-capability-lead-worth | What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier | social_science | accepted | arxiv:2612.00902 |
+| 2026-jetwani-frontier-document-parsing-vlms-vs-parsers | The Frontier of Document Parsing: General VLMs vs. Specialized Parsers | ai_engineering | accepted | llamaindex.ai/blog/the-frontier-of-document-parsing |
 | 2026-chopra-generative-ai-effort-opacity | Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work | social_science, ai_engineering | accepted | arxiv:2612.00544 |
 | 2026-mollick-organizational-ai-gap | The Organizational AI Gap | social_science, ai_engineering | accepted | oneusefulthing.org/p/the-organizational-ai-gap |
 | 2026-allenai-dr-tulu2-deep-research-agent | DR Tulu 2 | ai_engineering | accepted | huggingface.co/blog/allenai/dr-tulu2 |
