@@ -250,6 +250,7 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-chase-agent-ticketing-systems | The Unreasonable Effectiveness of Ticketing Systems for Agents | ai_engineering | accepted | langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents |
 | 2026-zhang-xu-capability-lead-worth | What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier | social_science | accepted | arxiv:2612.00902 |
 | 2026-jetwani-frontier-document-parsing-vlms-vs-parsers | The Frontier of Document Parsing: General VLMs vs. Specialized Parsers | ai_engineering | accepted | llamaindex.ai/blog/the-frontier-of-document-parsing |
 | 2026-chopra-generative-ai-effort-opacity | Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work | social_science, ai_engineering | accepted | arxiv:2612.00544 |

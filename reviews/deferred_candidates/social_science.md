@@ -156,7 +156,7 @@
 - title: Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment
 - domain: social_science
 - first_encountered: 2026-08-21
-- last_encountered: 2026-11-27
+- last_encountered: 2026-12-07
 - source_type: academic
 - reason_class: verification_insufficient
 - reason: nber.org fetched OK but shows only "August 2026" (no day-level date); cannot confirm if after 2026-08-20. RCT evidence on AI math tutoring — would score high on lens 1/6 if in-window.
@@ -168,7 +168,7 @@
 - title: AI Agents and Prompt Engineering in Econometric Coding
 - domain: social_science, ai_engineering
 - first_encountered: 2026-08-22
-- last_encountered: 2026-11-27
+- last_encountered: 2026-12-07
 - source_type: academic
 - reason_class: verification_insufficient
 - reason: nber.org fetched OK but shows only "August 2026" (no day-level date); cannot confirm if after 2026-08-20. Cross-domain: agent-autonomy levels raise econometric-coding task completion 74%→96% at ~$0.08/op (Galiani et al.).
@@ -291,7 +291,7 @@
 - title: Speculative Growth and the AI "Bubble"
 - domain: social_science
 - first_encountered: 2026-11-17
-- last_encountered: 2026-11-17
+- last_encountered: 2026-12-07
 - source_type: academic
 - reason_class: verification_insufficient
 - reason: Ricardo J. Caballero paper on MIT Economics publications page, listed "August 2026" but the PDF file path is in a 2026-11 folder; unclear if this is a November revision/re-upload or a stale link, so true visibility date unconfirmed.
@@ -363,7 +363,7 @@
 - title: ChatGPT Boosted Consultants' Scores, Not Their Knowledge
 - domain: social_science
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-06
+- last_encountered: 2026-12-07
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (26 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -387,24 +387,24 @@
 - title: Miracle or Myth? Assessing the Macroeconomic Productivity Gains from Artificial Intelligence
 - domain: social_science
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-06
+- last_encountered: 2026-12-07
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; distinct DOI (b524a072-en) from the archived G7 paper (a5319ab5-en) — likely a separate companion paper with a lower TFP estimate per search snippets.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: retry direct fetch in a future run, or have a human confirm the exact publication date and findings directly, and whether it duplicates the archived G7 paper; otherwise dismiss.; 12-05: same (403).
+- action_needed: retry direct fetch in a future run, or have a human confirm the exact publication date and findings directly, and whether it duplicates the archived G7 paper; otherwise dismiss.; 12-05: same (403).; 12-07: same (403).
 - status: pending
 
 ### https://www.oecd.org/en/publications/the-impact-of-artificial-intelligence-on-productivity-distribution-and-growth_8d900037-en.html
 - title: The impact of artificial intelligence on productivity, distribution and growth
 - domain: social_science
 - first_encountered: 2026-11-29
-- last_encountered: 2026-12-06
+- last_encountered: 2026-12-07
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: retry direct fetch in a future run, or have a human confirm date/findings directly and whether it duplicates the archived G7 or pending "Miracle or Myth" papers; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human confirm date/findings directly and whether it duplicates the archived G7 or pending "Miracle or Myth" papers; otherwise dismiss.; 12-07: same (403).
 - status: pending
 
 ### https://conference.nber.org/confer/2026/SI2026/ML/ludwig1.pdf
