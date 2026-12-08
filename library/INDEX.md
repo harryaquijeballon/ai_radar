@@ -657,3 +657,14 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-lou-qiu-death-of-academic-conference | The Death of the Academic Conference | social_science, ai_engineering | accepted | blog.cosmos-institute.org/p/the-death-of-the-academic-conference |
 | 2026-mokski-sarkar-frontier-intelligence-demand | The Demand for Frontier Intelligence | social_science | accepted | openai.com/index/the-demand-for-frontier-intelligence |
 | 2026-dewettinck-product-level-debiased-ml | From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data | social_science | accepted | arxiv:2612.05850 |
+| 2026-lyttelton-coding-agents-social-science-rct | Can coding agents accelerate social science? | social_science, ai_engineering | accepted | anthropic:research/working-papers/2026-03 |
+| 2026-levyyeyati-ai-adoption-speed-adjustment-capacity | Too Fast to Adjust: AI Adoption Speed and Finite Adjustment Capacity | social_science | accepted | arxiv:2611.38254 |
+| 2026-conte-ai-query-emissions-social-cost | Greenhouse-Gas Emissions and the Social Cost of AI Queries | social_science | accepted | arxiv:2611.40350 |
+| 2026-bhatti-step-limit-leaderboards-wrong-agent | Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent | ai_engineering | accepted | arxiv:2612.06816 |
+| 2026-malica-verification-by-design-scientific-software | Verification by Design for AI-Generated Scientific Software: A Controlled Experiment | ai_engineering | accepted | arxiv:2612.04471 |
+| 2026-wei-shared-errors-llm-peer-review | Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages | ai_engineering | accepted | arxiv:2612.05742 |
+| 2026-cao-diagnosing-coordination-failures-multiagent | Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies | ai_engineering | accepted | arxiv:2612.06884 |
+| 2026-liu-cancellation-not-reclamation-sandbox-accounting | Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation | ai_engineering | accepted | arxiv:2612.04803 |
+| 2026-jain-jinx-duplicate-pr-warnings | Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents | ai_engineering | accepted | arxiv:2612.07624 |
+| 2026-servicenow-eva-bench-multilingual | EVA-Bench Goes Multilingual: What English Scores Don't Tell You | ai_engineering | accepted | huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual |
+| 2026-huggingface-harness-adapters-lora | Harness Adapters for All, Now! | ai_engineering | accepted | huggingface.co/blog/harness-adapters-for-all |

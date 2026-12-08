@@ -252,7 +252,7 @@
 - title: Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.
 - domain: ai_engineering
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
@@ -264,7 +264,7 @@
 - title: Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover
 - domain: ai_engineering
 - first_encountered: 2026-11-27
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (27 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text
@@ -276,7 +276,7 @@
 - title: How to Test LLM State Tracking With a StateBench-Style Deployment Log
 - domain: ai_engineering
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (28 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -312,12 +312,12 @@
 - title: GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity
 - domain: ai_engineering
 - first_encountered: 2026-11-30
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/date (30 Nov 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the model/harness coding comparison directly; review against lens 1/7 if confirmed; otherwise dismiss.; 12-02: re-encountered via feed, still 403.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the model/harness coding comparison directly; review against lens 1/7 if confirmed; otherwise dismiss.; 12-02: re-encountered via feed, still 403.; 12-08: same.
 - status: pending
 
 ### https://arxiv.org/abs/2611.28173
@@ -336,7 +336,7 @@
 - title: Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline
 - domain: ai_engineering
 - first_encountered: 2026-12-02
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/authors/date (1 Dec 2026), but the article page returned HTTP 403, so claims can't be traced to source text.
@@ -348,19 +348,19 @@
 - title: AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API
 - domain: ai_engineering
 - first_encountered: 2026-12-04
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (3 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the trimming-vs-summarization comparison directly; review against lens 2 if confirmed; otherwise dismiss.; 12-05: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the trimming-vs-summarization comparison directly; review against lens 2 if confirmed; otherwise dismiss.; 12-05: same (403).; 12-08: same.
 - status: pending
 
 ### https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/
 - title: A More Accurate AI Video Detector Missed Twice as Many Audio Fakes
 - domain: ai_engineering, social_science
 - first_encountered: 2026-12-03
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (2 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
@@ -372,67 +372,79 @@
 - title: Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU
 - domain: ai_engineering
 - first_encountered: 2026-12-05
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (4 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the RAG/document-chatbot build pattern directly; review against lens 8 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the RAG/document-chatbot build pattern directly; review against lens 8 if confirmed; otherwise dismiss.; 12-08: same (403).
 - status: pending
 
 ### https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases
 - title: Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases
 - domain: ai_engineering
 - first_encountered: 2026-12-06
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (5 Dec 2026, Javier Marín Valenzuela), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the no-answer-case training/abstention argument directly; review against lens 4 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the no-answer-case training/abstention argument directly; review against lens 4 if confirmed; otherwise dismiss.; 12-08: same (403).
 - status: pending
 
 ### https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts
 - title: QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts
 - domain: ai_engineering
 - first_encountered: 2026-12-06
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (4 Dec 2026, Shimin Zhang), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the fine-tuning result directly; review against lens 7 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the fine-tuning result directly; review against lens 7 if confirmed; otherwise dismiss.; 12-08: same (403).
 - status: pending
 
 ### https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/
 - title: Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS
 - domain: ai_engineering
 - first_encountered: 2026-12-07
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (6 Dec 2026, Chaim Rand), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the GPU co-location technique directly; review against lens 2/5 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the GPU co-location technique directly; review against lens 2/5 if confirmed; otherwise dismiss.; 12-08: same (403).
 - status: pending
 
 ### https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/
 - title: A Practitioner's Guide to 6 Enterprise AI Architecture Patterns
 - domain: ai_engineering
 - first_encountered: 2026-12-07
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (6 Dec 2026, Partha Sarkar), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the architecture patterns and any tradeoff evidence directly; review against lens 1 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the architecture patterns and any tradeoff evidence directly; review against lens 1 if confirmed; otherwise dismiss.; 12-08: same (403).
+- status: pending
+
+### https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/
+- title: Graph Memory for Coding Agents, Explained With a Claude Code Plugin
+- domain: ai_engineering
+- first_encountered: 2026-12-08
+- last_encountered: 2026-12-08
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (7 Dec 2026, Tomaz Bratanic), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the graph-memory technique and Claude Code plugin example directly; review against lens 2 if confirmed; otherwise dismiss.
 - status: pending
 
 ### https://huggingface.co/blog/servicenow/eva-bench-multilingual
 - title: EVA-Bench Goes Multilingual: What English Scores Don't Tell You
 - domain: ai_engineering
 - first_encountered: 2026-12-03
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-08
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: huggingface.co is allowlisted and the blog index shows this title/date (2 Dec 2026, ServiceNow-AI), but the post's own page returned HTTP 404 at the indexed path, so claims can't be traced to source text.
