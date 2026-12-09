@@ -408,46 +408,58 @@
 - title: Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS
 - domain: ai_engineering
 - first_encountered: 2026-12-07
-- last_encountered: 2026-12-08
+- last_encountered: 2026-12-09
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (6 Dec 2026, Chaim Rand), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the GPU co-location technique directly; review against lens 2/5 if confirmed; otherwise dismiss.; 12-08: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the GPU co-location technique directly; review against lens 2/5 if confirmed; otherwise dismiss.; 12-08: same (403).; 12-09: same.
 - status: pending
 
 ### https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/
 - title: A Practitioner's Guide to 6 Enterprise AI Architecture Patterns
 - domain: ai_engineering
 - first_encountered: 2026-12-07
-- last_encountered: 2026-12-08
+- last_encountered: 2026-12-09
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (6 Dec 2026, Partha Sarkar), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the architecture patterns and any tradeoff evidence directly; review against lens 1 if confirmed; otherwise dismiss.; 12-08: same (403).
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the architecture patterns and any tradeoff evidence directly; review against lens 1 if confirmed; otherwise dismiss.; 12-08: same (403).; 12-09: same.
 - status: pending
 
 ### https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/
 - title: Graph Memory for Coding Agents, Explained With a Claude Code Plugin
 - domain: ai_engineering
 - first_encountered: 2026-12-08
-- last_encountered: 2026-12-08
+- last_encountered: 2026-12-09
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (7 Dec 2026, Tomaz Bratanic), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the graph-memory technique and Claude Code plugin example directly; review against lens 2 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the graph-memory technique and Claude Code plugin example directly; review against lens 2 if confirmed; otherwise dismiss.; 12-09: same (403).
 - status: pending
 
 ### https://huggingface.co/blog/servicenow/eva-bench-multilingual
 - title: EVA-Bench Goes Multilingual: What English Scores Don't Tell You
 - domain: ai_engineering
 - first_encountered: 2026-12-03
-- last_encountered: 2026-12-08
+- last_encountered: 2026-12-09
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: huggingface.co is allowlisted and the blog index shows this title/date (2 Dec 2026, ServiceNow-AI), but the post's own page returned HTTP 404 at the indexed path, so claims can't be traced to source text.
 - surfaced_by: watchlist:huggingface-blog
-- action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.; 12-04: same (404).; 12-07: still listed, same path.
+- action_needed: locate the correct post URL and confirm content directly; review against lens 4 (multilingual evaluation gaps) if confirmed; otherwise dismiss.; 12-04: same (404).; 12-07: still listed, same path.; 12-09: now archived in the library.
+- status: pending
+
+### https://towardsdatascience.com/federated-learning-for-generative-ai-explained
+- title: Federated Learning for Generative AI, Explained
+- domain: ai_engineering
+- first_encountered: 2026-12-09
+- last_encountered: 2026-12-09
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its feed confirms this title/author/date (8 Dec 2026, Fiona Victoria), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the privacy-preserving fine-tuning technique directly; review against lens 2/6 if confirmed; otherwise dismiss.
 - status: pending

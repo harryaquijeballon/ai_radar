@@ -250,6 +250,15 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-frank-rock-beane-ai-exposure-overread | Exposed does not mean hosed: understanding AI potential at work | social_science | accepted | arxiv:2612.11288 |
+| 2026-zhang-yang-text-not-demand-ai-languages | Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages | social_science, ai_engineering | accepted | arxiv:2612.09717 |
+| 2026-wang-he-majority-vote-hurts-llm-judge-panels | When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols | ai_engineering | accepted | arxiv:2612.11523 |
+| 2026-cao-liu-full-visibility-agent-swarms | Full Visibility Makes Agent Swarms Converge Prematurely | ai_engineering | accepted | arxiv:2612.10221 |
+| 2026-gopikrishnan-talk-is-not-coordination | Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control | ai_engineering, social_science | accepted | arxiv:2612.08633 |
+| 2026-kotevska-florey-local-safety-does-not-compose | When Local Safety Does Not Compose: Measuring the Limits of Automated Risk Assessment for Cross-Institutional Agentic Systems | ai_engineering | accepted | arxiv:2612.08444 |
+| 2026-menon-jha-agent-harness-safety-effect | More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety | ai_engineering | accepted | arxiv:2612.09954 |
+| 2026-dan-failures-treated-as-successes | When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations | ai_engineering | accepted | arxiv:2612.10809 |
+| 2026-lynch-hai-benchmark-gag-clauses | Benchmarking Is Central to AI. But You Might Be Sued for It. | ai_engineering | accepted | hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it |
 | 2026-chase-agent-ticketing-systems | The Unreasonable Effectiveness of Ticketing Systems for Agents | ai_engineering | accepted | langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents |
 | 2026-zhang-xu-capability-lead-worth | What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier | social_science | accepted | arxiv:2612.00902 |
 | 2026-jetwani-frontier-document-parsing-vlms-vs-parsers | The Frontier of Document Parsing: General VLMs vs. Specialized Parsers | ai_engineering | accepted | llamaindex.ai/blog/the-frontier-of-document-parsing |
