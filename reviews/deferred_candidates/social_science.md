@@ -442,3 +442,15 @@
 - surfaced_by: open search (economic growth/productivity lens)
 - action_needed: approve iza.org for the allowlist (source proposal also logged), or have a human read and confirm the model and findings directly; otherwise dismiss.
 - status: pending
+
+### https://www.idea.int/publications/catalogue/html/governing-artificial-intelligence-elections
+- title: Governing Artificial Intelligence in Elections
+- domain: social_science
+- first_encountered: 2026-12-10
+- last_encountered: 2026-12-10
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: idea.int (International IDEA) is not on the egress allowlist; a Dec 2026 report on AI governance frameworks for electoral management bodies, found via open search (lens 7).
+- surfaced_by: open search (political science / AI governance of elections lens)
+- action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.
+- status: pending

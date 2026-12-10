@@ -677,3 +677,20 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-jain-jinx-duplicate-pr-warnings | Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents | ai_engineering | accepted | arxiv:2612.07624 |
 | 2026-servicenow-eva-bench-multilingual | EVA-Bench Goes Multilingual: What English Scores Don't Tell You | ai_engineering | accepted | huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual |
 | 2026-huggingface-harness-adapters-lora | Harness Adapters for All, Now! | ai_engineering | accepted | huggingface.co/blog/harness-adapters-for-all |
+| 2026-li-leaf-multiagent-failure-attribution | Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution | ai_engineering | accepted | arxiv:2612.12514 |
+| 2026-chen-latentshield-decision-boundary-monitoring | LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring | ai_engineering | accepted | arxiv:2612.12681 |
+| 2026-brito-baquero-private-depth-composition-gap | Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication | ai_engineering | accepted | arxiv:2612.13022 |
+| 2026-zhu-whoa-abstention-attribution | Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.10746 |
+| 2026-nath-when-agents-go-wrong-failure-eval | When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems | ai_engineering | accepted | arxiv:2612.10794 |
+| 2026-chen-zhu-zheng-ai-agent-teams-earn-keep | Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight | ai_engineering | accepted | arxiv:2612.09314 |
+| 2026-vallier-artificial-pin-factory-agent-roles | The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays | ai_engineering | accepted | arxiv:2612.11587 |
+| 2026-kumar-dhawan-kulkarni-reasoning-on-demand | Reasoning on Demand for Production Multi-Agent Assistants | ai_engineering | accepted | arxiv:2612.06883 |
+| 2026-zhu-natureswarm-coordination | NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.06455 |
+| 2026-burns-agentmixerbench-privacy-utility | AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems | ai_engineering | accepted | arxiv:2612.06945 |
+| 2026-samuel-sok-agent-security-benchmarking | SoK: Security Benchmarking for Autonomous AI Agents | ai_engineering | accepted | arxiv:2612.06948 |
+| 2026-huggingface-recall-eval-agent-memory | Can Your Agent's Memory Find the Answer? Introducing recall-eval | ai_engineering | accepted | huggingface.co/blog/recall-eval |
+| 2026-epoch-ebr-bench-learning-from-practice | AI can now learn from practice almost as much as humans on EBR-bench | ai_engineering | accepted | epoch.ai/data-insights/ebr-bench-learning-from-practice |
+| 2026-openai-searchlight-vulnerability-response | Scaling a coordinated response to critical vulnerabilities | ai_engineering | accepted | openai.com/index/vulnerability-response-with-ai |
+| 2026-schmidt-carbon-cost-of-computing | The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy | social_science | accepted | arxiv:2612.13560 |
+| 2026-hall-wang-anthropic-multiagent-governance | The political economy of multi-agent governance | social_science, ai_engineering | accepted | anthropic.com/research/multi-agent-governance |
+| 2026-appel-hall-anthropic-2026-midterms | Looking back on the 2026 midterms | social_science | accepted | anthropic.com/research/2026-midterms |
