@@ -694,3 +694,16 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-schmidt-carbon-cost-of-computing | The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy | social_science | accepted | arxiv:2612.13560 |
 | 2026-hall-wang-anthropic-multiagent-governance | The political economy of multi-agent governance | social_science, ai_engineering | accepted | anthropic.com/research/multi-agent-governance |
 | 2026-appel-hall-anthropic-2026-midterms | Looking back on the 2026 midterms | social_science | accepted | anthropic.com/research/2026-midterms |
+| 2026-coppola-schaab-structural-macro-ai-agents | Structural Macroeconomics with AI Agents | social_science, ai_engineering | accepted | arxiv:2612.14106 |
+| 2026-bichler-llm-pricing-agents-collusion | Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play | social_science | accepted | arxiv:2612.15329 |
+| 2026-sharp-teutloff-ai-usage-data-labor-research | Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs | social_science | provisional | arxiv:2612.15240 |
+| 2026-jones-anthropic-acceleration-ai-capabilities | Understanding the acceleration in AI capabilities | social_science, ai_engineering | accepted | anthropic.com/research/acceleration-in-ai-capabilities |
+| 2026-anthropic-risk-report-update-alignment-rd | Updating the alignment and AI R&D risk assessments from our August Risk Report | social_science, ai_engineering | accepted | anthropic.com/news/risk-report-updates |
+| 2026-openai-water-electricity-ai-use | How much water and electricity does AI use? | social_science, ai_engineering | provisional | openai.com/index/how-much-water-and-electricity-does-ai-use |
+| 2026-ibm-cuga-agents-wake-up | Agents That Wake Up: How CUGA Listens, Acts and Reports Back | ai_engineering | accepted | huggingface.co/blog/ibm-research/cuga-agents-that-wake-up |
+| 2026-huggingface-evaleval-eu-ai-office-manipulation | Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations | ai_engineering, social_science | accepted | huggingface.co/blog/evaleval-eu-ai-office |
+| 2026-comi-gait-agent-intent-verification | GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests | ai_engineering | accepted | arxiv:2612.14080 |
+| 2026-torun-yilmaz-where-tokens-go-harness | Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent | ai_engineering | provisional | arxiv:2612.11850 |
+| 2026-reischl-feurer-six-pitfalls-coding-agent-cost | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | ai_engineering | provisional | arxiv:2612.15434 |
+| 2026-jiang-science-autonomous-research-discovery | On the science of autonomous research and discovery I | ai_engineering | provisional | arxiv:2612.15488 |
+| 2026-minimax-code-harness-engineering | MiniMax Code: Harness Engineering for Agent Efficiency | ai_engineering | provisional | arxiv:2612.13801 |
