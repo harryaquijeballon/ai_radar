@@ -707,3 +707,7 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-reischl-feurer-six-pitfalls-coding-agent-cost | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | ai_engineering | provisional | arxiv:2612.15434 |
 | 2026-jiang-science-autonomous-research-discovery | On the science of autonomous research and discovery I | ai_engineering | provisional | arxiv:2612.15488 |
 | 2026-minimax-code-harness-engineering | MiniMax Code: Harness Engineering for Agent Efficiency | ai_engineering | provisional | arxiv:2612.13801 |
+| 2026-cunningham-econometric-decisions-ai-agents | Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes | social_science, ai_engineering | accepted | arxiv:2612.16805 |
+| 2026-burtenshaw-rasul-swarm-communication-topologies | Swarms, Solos, Messageboards, and Artifactory: When Does It Help to Let a Swarm Talk? | ai_engineering | accepted | huggingface.co/blog/training-swarms-part-2 |
+| 2026-caria-majumder-ai-economic-lives-lmic | AI and Economic Lives: Shaping Workers' Skills, Productivity, and Job Prospects | social_science | accepted | povertyactionlab.org/blog/ai-and-economic-lives-shaping-workers-skills-productivity-and-job-prospects |
+| 2026-ren-silent-degeneracy-agent-based-models | Silent Degeneracy in Agent-Based Models: How Compensating Defects Produce Plausible Simulation Results | ai_engineering, social_science | accepted | arxiv:2612.15494 |

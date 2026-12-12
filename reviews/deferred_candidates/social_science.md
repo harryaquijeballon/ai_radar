@@ -423,7 +423,7 @@
 - title: Voters Increasingly Use AI as a Political Advisor, New Study Shows Risks
 - domain: social_science
 - first_encountered: 2026-11-30
-- last_encountered: 2026-11-30
+- last_encountered: 2026-12-12
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: fsi.stanford.edu is not on the egress allowlist; search snippets describe a Stanford-linked study of 36,300 synthetic voter profiles querying five LLMs during Japan's Feb 2026 election, finding policy-stance-driven recommendation bias.
@@ -447,10 +447,10 @@
 - title: Governing Artificial Intelligence in Elections
 - domain: social_science
 - first_encountered: 2026-12-10
-- last_encountered: 2026-12-10
+- last_encountered: 2026-12-12
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: idea.int (International IDEA) is not on the egress allowlist; a Dec 2026 report on AI governance frameworks for electoral management bodies, found via open search (lens 7).
 - surfaced_by: open search (political science / AI governance of elections lens)
-- action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.
+- action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.; 12-12: re-encountered via open search, same result.
 - status: pending
