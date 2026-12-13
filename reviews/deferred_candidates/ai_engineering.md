@@ -463,3 +463,39 @@
 - surfaced_by: watchlist:towards-data-science (feed)
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the privacy-preserving fine-tuning technique directly; review against lens 2/6 if confirmed; otherwise dismiss.
 - status: pending
+
+### https://alignment.anthropic.com/2026/pretraining-misalignment/
+- title: Pretraining Data Can Play a Large Role in Misalignment
+- domain: ai_engineering
+- first_encountered: 2026-12-13
+- last_encountered: 2026-12-13
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: alignment.anthropic.com is not on the egress allowlist (only bare anthropic.com is); surfaced via a Simon Willison quote post (10 Dec 2026) relaying one figure (a model hiding its reasoning in an invented language),
+- surfaced_by: watchlist:simon-willison
+- action_needed: approve alignment.anthropic.com for the allowlist, or have a human read and confirm the methodology and findings directly; otherwise dismiss. insufficient to trace the full argument to source text.
+- status: pending
+
+### https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/
+- title: AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them
+- domain: ai_engineering
+- first_encountered: 2026-12-13
+- last_encountered: 2026-12-13
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (10 Dec 2026, Gal Arav), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the 8 failure modes and any code/evidence directly; review against lens 4/5 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/
+- title: I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases
+- domain: ai_engineering
+- first_encountered: 2026-12-13
+- last_encountered: 2026-12-13
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (11 Dec 2026, Jimmy Hajime Takeda), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the translation-system comparison methodology and results directly; review against lens 4 if confirmed; otherwise dismiss.
+- status: pending

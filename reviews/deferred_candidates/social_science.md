@@ -454,3 +454,15 @@
 - surfaced_by: open search (political science / AI governance of elections lens)
 - action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.; 12-12: re-encountered via open search, same result.
 - status: pending
+
+### https://www.gsmaintelligence.com/research/iot-and-enterprise-markets-five-trends-to-watch-in-2027
+- title: IoT and enterprise markets: five trends to watch in 2027
+- domain: social_science
+- first_encountered: 2026-12-13
+- last_encountered: 2026-12-13
+- source_type: primary
+- reason_class: verification_insufficient
+- reason: GSMA Intelligence's research index lists this item under "Dec 2026" only (no day-level date), and it is marked Premium/locked, so the AI/IoT content cannot be read to trace any claim to source text.
+- surfaced_by: watchlist:gsma-intelligence
+- action_needed: confirm the exact publication date and obtain accessible content (subscription access or a human read); review against lens 3 if confirmed in-window.
+- status: pending
