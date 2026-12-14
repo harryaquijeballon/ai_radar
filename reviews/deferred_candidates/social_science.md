@@ -447,22 +447,34 @@
 - title: Governing Artificial Intelligence in Elections
 - domain: social_science
 - first_encountered: 2026-12-10
-- last_encountered: 2026-12-12
+- last_encountered: 2026-12-14
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: idea.int (International IDEA) is not on the egress allowlist; a Dec 2026 report on AI governance frameworks for electoral management bodies, found via open search (lens 7).
 - surfaced_by: open search (political science / AI governance of elections lens)
-- action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.; 12-12: re-encountered via open search, same result.
+- action_needed: approve idea.int for the allowlist, or have a human read and confirm the report's findings directly; otherwise dismiss.; 12-12: re-encountered via open search, same result.; 12-14: re-encountered via open search, same result.
 - status: pending
 
 ### https://www.gsmaintelligence.com/research/iot-and-enterprise-markets-five-trends-to-watch-in-2027
 - title: IoT and enterprise markets: five trends to watch in 2027
 - domain: social_science
 - first_encountered: 2026-12-13
-- last_encountered: 2026-12-13
+- last_encountered: 2026-12-14
 - source_type: primary
 - reason_class: verification_insufficient
 - reason: GSMA Intelligence's research index lists this item under "Dec 2026" only (no day-level date), and it is marked Premium/locked, so the AI/IoT content cannot be read to trace any claim to source text.
 - surfaced_by: watchlist:gsma-intelligence
-- action_needed: confirm the exact publication date and obtain accessible content (subscription access or a human read); review against lens 3 if confirmed in-window.
+- action_needed: confirm the exact publication date and obtain accessible content (subscription access or a human read); review against lens 3 if confirmed in-window.; 12-14: re-encountered via watchlist fetch, still Premium/locked, same result.
+- status: pending
+
+### https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html
+- title: AI adoption is widespread but still shallow - Evidence from the new Global Economic Survey on AI
+- domain: social_science
+- first_encountered: 2026-12-14
+- last_encountered: 2026-12-14
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe a 62-country OECD/Google/Ipsos survey launched 11 Dec 2026, quantifying consumer-vs-workplace AI use gaps and a 0.2-0.6pp MFP estimate.
+- surfaced_by: open search (economic growth/productivity lens)
+- action_needed: retry direct fetch in a future run, or have a human confirm the exact findings and publication date directly; review against lenses 1/2/3 if confirmed; note the Google-partnership vendor caveat if archived.
 - status: pending

@@ -715,3 +715,13 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-langchain-second-frontier-intelligence | What It Actually Takes to Build on the Second Frontier of Intelligence | ai_engineering | accepted | langchain.com/blog/second-frontier-of-intelligence |
 | 2026-li-epoch-context-cache-efficiency | Open-weight models store 2.3× more context tokens per GB of memory per layer each year | ai_engineering | accepted | epoch.ai/data-insights/context-cache-efficiency-open-models |
 | 2026-jennings-nvidia-nemotron-open-data | The Open Data Behind Nemotron Models | ai_engineering | accepted | huggingface.co/blog/nvidia/open-data-behind-nemotron-models |
+| 2026-zhang-pareto-frontier-communication-topologies | Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for LLM-Based Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.16188 |
+| 2026-pandey-typed-plans-lightweight-judges | Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents | ai_engineering | accepted | arxiv:2612.17231 |
+| 2026-cross-concordia-island-synthetic-psychology | Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents | social_science, ai_engineering | accepted | arxiv:2612.16981 |
+| 2026-qu-agentsos-rust-kernel | AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.15688 |
+| 2026-dumitru-cooperation-bench | Cooperation Bench: Tools Are Easy, People Are Hard | ai_engineering | accepted | arxiv:2612.15271 |
+| 2026-modasiya-intervened-partial-replay-trajectory-repair | Intervened Partial Replay for Multi-Turn Agent Trajectory Repair | ai_engineering | accepted | arxiv:2612.17271 |
+| 2026-mathur-portable-units-of-knowledge | Portable Units of Knowledge for Framework-Free Scientific Agent Systems | ai_engineering | accepted | arxiv:2612.15769 |
+| 2026-he-agentopt-v02 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | ai_engineering | accepted | arxiv:2612.17228 |
+| 2026-cogent-langsmith-ai-native-cyber-defense | How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith | ai_engineering | accepted | langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith |
+| 2026-ebrahimikahou-maliar-best-response-gradients | Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium | social_science | accepted | arxiv:2612.15847 |
