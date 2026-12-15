@@ -250,6 +250,17 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-kim-finbert-fomc-aspects | FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma | social_science | accepted | arxiv:2612.18072 |
+| 2026-yu-chinese-genealogies-ai-pipeline | An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies | social_science, ai_engineering | accepted | arxiv:2612.18159 |
+| 2026-an-ibm-programmatic-inference | Programmatic Inference: Compiling Requests into Self-Verifying Programs | ai_engineering | accepted | huggingface.co/blog/ibm-research/programmatic-inference |
+| 2026-epoch-naive-eci-frontier-benchmarking | Faulty Benchmarking Could Understate Frontier AI Progress | ai_engineering | accepted | epoch.ai/data-insights/naive-eci-frontier |
+| 2026-openai-skydive-computer-use | Skydive: A Streaming-Perception Architecture for Computer-Use Agents | ai_engineering | accepted | openai.com/index/meet-skydive |
+| 2026-vattikonda-ata-agentic-economies-benchmark | AτA: A Benchmark for Multi-Agent Interaction in Agentic Economies | ai_engineering, social_science | accepted | arxiv:2612.19026 |
+| 2026-zou-free-riders-multiagent-debate | When Debaters Are Self-Interested: Free-Riders Emerge in Multi-Agent Debate | ai_engineering | accepted | arxiv:2612.18151 |
+| 2026-ye-management-driven-agent-teams | Management-Driven AI Agent Teams for Accelerating Computational Engineering Research | ai_engineering | accepted | arxiv:2612.18238 |
+| 2026-suresh-langsmith-chat-persistent-agent | How We Rebuilt LangSmith Chat into a Persistent Agent | ai_engineering | accepted | langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent |
+| 2026-camel-ai-camel-framework | CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications | ai_engineering | accepted | arxiv:2612.18082 |
+| 2026-chen-sun-ehr-multiagent-policy-placement | Policy Placement and Evidence Access in Multi-Agent EHR Workflows | ai_engineering | accepted | arxiv:2612.17996 |
 | 2026-frank-rock-beane-ai-exposure-overread | Exposed does not mean hosed: understanding AI potential at work | social_science | accepted | arxiv:2612.11288 |
 | 2026-zhang-yang-text-not-demand-ai-languages | Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages | social_science, ai_engineering | accepted | arxiv:2612.09717 |
 | 2026-wang-he-majority-vote-hurts-llm-judge-panels | When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols | ai_engineering | accepted | arxiv:2612.11523 |

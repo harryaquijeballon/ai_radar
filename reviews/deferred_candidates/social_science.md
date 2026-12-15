@@ -387,7 +387,7 @@
 - title: Miracle or Myth? Assessing the Macroeconomic Productivity Gains from Artificial Intelligence
 - domain: social_science
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-15
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; distinct DOI (b524a072-en) from the archived G7 paper (a5319ab5-en) — likely a separate companion paper with a lower TFP estimate per search snippets.
@@ -399,7 +399,7 @@
 - title: The impact of artificial intelligence on productivity, distribution and growth
 - domain: social_science
 - first_encountered: 2026-11-29
-- last_encountered: 2026-12-07
+- last_encountered: 2026-12-15
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.
@@ -447,7 +447,7 @@
 - title: Governing Artificial Intelligence in Elections
 - domain: social_science
 - first_encountered: 2026-12-10
-- last_encountered: 2026-12-14
+- last_encountered: 2026-12-15
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: idea.int (International IDEA) is not on the egress allowlist; a Dec 2026 report on AI governance frameworks for electoral management bodies, found via open search (lens 7).
@@ -471,7 +471,7 @@
 - title: AI adoption is widespread but still shallow - Evidence from the new Global Economic Survey on AI
 - domain: social_science
 - first_encountered: 2026-12-14
-- last_encountered: 2026-12-14
+- last_encountered: 2026-12-15
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe a 62-country OECD/Google/Ipsos survey launched 11 Dec 2026, quantifying consumer-vs-workplace AI use gaps and a 0.2-0.6pp MFP estimate.
