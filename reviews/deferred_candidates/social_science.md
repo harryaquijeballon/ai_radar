@@ -471,7 +471,7 @@
 - title: AI adoption is widespread but still shallow - Evidence from the new Global Economic Survey on AI
 - domain: social_science
 - first_encountered: 2026-12-14
-- last_encountered: 2026-12-15
+- last_encountered: 2026-12-16
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe a 62-country OECD/Google/Ipsos survey launched 11 Dec 2026, quantifying consumer-vs-workplace AI use gaps and a 0.2-0.6pp MFP estimate.

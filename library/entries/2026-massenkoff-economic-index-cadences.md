@@ -59,3 +59,4 @@ The page was fetched on 2026-10-16 and its raw text checked string by string wit
 [2026-huang-81k-interviews-what-people-want-from-ai](2026-huang-81k-interviews-what-people-want-from-ai.md) — earlier open-ended interview study of Claude users by the same economics team.
 [2026-korinek-economic-scenarios-transformative-ai](2026-korinek-economic-scenarios-transformative-ai.md) — shares authors (Sacher, McCrory); its scenario survey is a separate instrument.
 [2026-epoch-near-daily-ai-use-growth](2026-epoch-near-daily-ai-use-growth.md) — independent US adoption measure to set against this vendor-side usage data.
+[2026-legate-yang-economic-index-undercurrents](2026-legate-yang-economic-index-undercurrents.md) — the December 2026 instalment of the same report series.

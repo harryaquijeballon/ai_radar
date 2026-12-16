@@ -67,7 +67,7 @@ Verification: `partial`.
 
 ## Updates
 
-None yet.
+- **2026-12-16** — Re-encountered via today's arXiv econ.GN cross-list listing (dedup match, P4). Re-fetched the abstract page directly; content unchanged from capture, no new independent corroboration found for the load-bearing eight-limitation/two-tier claims. Verification attempt unsuccessful: remains `provisional`.
 
 ## Related entries
 

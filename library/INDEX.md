@@ -736,3 +736,9 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-he-agentopt-v02 | AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems | ai_engineering | accepted | arxiv:2612.17228 |
 | 2026-cogent-langsmith-ai-native-cyber-defense | How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith | ai_engineering | accepted | langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith |
 | 2026-ebrahimikahou-maliar-best-response-gradients | Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium | social_science | accepted | arxiv:2612.15847 |
+| 2026-legate-yang-economic-index-undercurrents | Anthropic Economic Index report: Undercurrents | social_science | accepted | anthropic.com/research/economic-index-december-2026-report |
+| 2026-metr-monitorability-agent-concealment | Measuring AI Abilities to Conceal and Detect Off-Task Actions | ai_engineering | accepted | metr.org/blog/2026-12-15-monitorability |
+| 2026-anthropic-embedded-evaluators-policy-principles | Policy principles for embedding independent evaluators in frontier AI companies | social_science, ai_engineering | accepted | anthropic.com/news/policy-principles-embedded-evaluators |
+| 2026-ilango-waops-whatsapp-agent-ops | Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp | ai_engineering | accepted | arxiv:2612.21445 |
+| 2026-kelling-slurmtainer-agentic-hpc-sandboxing | Slurmtainer: Safer Agentic Supercomputer Use in Userland | ai_engineering | accepted | arxiv:2612.21776 |
+| 2026-anthropic-disrupting-russia-recruitment | Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine | ai_engineering, social_science | accepted | anthropic.com/news/disrupting-deceptive-recruitment-russia |
