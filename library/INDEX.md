@@ -742,3 +742,11 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-ilango-waops-whatsapp-agent-ops | Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp | ai_engineering | accepted | arxiv:2612.21445 |
 | 2026-kelling-slurmtainer-agentic-hpc-sandboxing | Slurmtainer: Safer Agentic Supercomputer Use in Userland | ai_engineering | accepted | arxiv:2612.21776 |
 | 2026-anthropic-disrupting-russia-recruitment | Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine | ai_engineering, social_science | accepted | anthropic.com/news/disrupting-deceptive-recruitment-russia |
+| 2026-google-atlas-v2-useful-uneven | Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 | social_science | accepted | arxiv:2612.24667 |
+| 2026-munyikwa-agentic-task-ecosystem | The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation | social_science, ai_engineering | accepted | arxiv:2612.17438 |
+| 2026-manso-verdun-thompson-ai-theory-research-costs | AI Disruption and Falling Costs in Theory Research | social_science, ai_engineering | accepted | arxiv:2612.23038 |
+| 2026-forster-gamberi-schmidt-data-capital-value | The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition of Firm Value | social_science | accepted | arxiv:2612.23319 |
+| 2026-longobucco-procurement-corruption-llm-embeddings | Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal | social_science, ai_engineering | accepted | arxiv:2612.19432 |
+| 2026-daniotti-wachs-feng-neffke-ai-coding-diffusion | Who is using AI to code? Global diffusion and impact of generative AI | social_science, ai_engineering | accepted | arxiv:2506.08945 |
+| 2026-pinto-ai-generated-tests-verify-anything | Do AI-Generated Tests Verify Anything? | ai_engineering | accepted | arxiv:2612.22284 |
+| 2026-xu-dai-learned-safety-games-tool-agents | Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games | ai_engineering | accepted | arxiv:2612.23339 |

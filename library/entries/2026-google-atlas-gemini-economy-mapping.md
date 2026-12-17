@@ -70,10 +70,11 @@ Not verified: sections 2–6 (data and methodology, and the detailed results cha
 
 ## Updates
 
-None yet.
+- **2026-12-17** — Successor paper published: [2026-google-atlas-v2-useful-uneven](2026-google-atlas-v2-useful-uneven.md) (ATLAS 2.0, arXiv:2612.24667), roughly 4x this report's scale (60M vs. 15M interactions, 151 countries), reaffirming the breadth-without-depth finding with new task-concentration and reach-vs-depth results.
 
 ## Related entries
 
+- [2026-google-atlas-v2-useful-uneven](2026-google-atlas-v2-useful-uneven.md) — ATLAS 2.0, the successor study at ~4x scale.
 - [2026-borri-tsyvinski-liu-ai-premium](2026-borri-tsyvinski-liu-ai-premium.md) — the closest methodological sibling: also realised-usage data rather than surveys, but priced through stock returns via OpenRouter tokens rather than mapped to occupations. Read together for two independent usage-based measures of AI exposure.
 - [2026-imas-ai-productivity-paradox](2026-imas-ai-productivity-paradox.md) — same Solow-paradox framing, and Alex Imas is a co-author of this paper; ATLAS supplies the usage-structure mechanism his synthesis argues for.
 - [2026-pethokoukis-ai-capability-business-payoff](2026-pethokoukis-ai-capability-business-payoff.md) — the flat aggregate TFP that breadth-without-depth helps explain.

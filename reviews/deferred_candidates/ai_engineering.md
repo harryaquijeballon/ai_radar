@@ -499,3 +499,15 @@
 - surfaced_by: watchlist:towards-data-science (feed)
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the translation-system comparison methodology and results directly; review against lens 4 if confirmed; otherwise dismiss.
 - status: pending
+
+### https://arxiv.org/abs/2612.24087
+- title: Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation
+- domain: ai_engineering
+- first_encountered: 2026-12-17
+- last_encountered: 2026-12-17
+- source_type: academic
+- reason_class: verification_insufficient
+- reason: arXiv abstract page gives the study design (4 judging mechanisms, Ocado production QA dataset, 2 judge models) but truncates before any results; the title's claim cannot be traced to source text from the public abstract alone.
+- surfaced_by: watchlist:arxiv-cs.CL (recent listing)
+- action_needed: fetch the full PDF or have a human confirm the per-mechanism alignment results before archiving; otherwise dismiss.
+- status: pending
