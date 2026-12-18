@@ -485,7 +485,7 @@
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (10 Dec 2026, Gal Arav), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the 8 failure modes and any code/evidence directly; review against lens 4/5 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the 8 failure modes and any code/evidence directly; review against lens 4/5 if confirmed; otherwise dismiss.; 12-18: re-encountered via feed, still 403.
 - status: pending
 
 ### https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/
@@ -497,7 +497,7 @@
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author/date (11 Dec 2026, Jimmy Hajime Takeda), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the translation-system comparison methodology and results directly; review against lens 4 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the translation-system comparison methodology and results directly; review against lens 4 if confirmed; otherwise dismiss.; 12-18: re-encountered via feed, still 403.
 - status: pending
 
 ### https://arxiv.org/abs/2612.24087
@@ -510,4 +510,28 @@
 - reason: arXiv abstract page gives the study design (4 judging mechanisms, Ocado production QA dataset, 2 judge models) but truncates before any results; the title's claim cannot be traced to source text from the public abstract alone.
 - surfaced_by: watchlist:arxiv-cs.CL (recent listing)
 - action_needed: fetch the full PDF or have a human confirm the per-mechanism alignment results before archiving; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/
+- title: "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses"
+- domain: ai_engineering
+- first_encountered: 2026-12-18
+- last_encountered: 2026-12-18
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author (Maxell Agustin Aguiran)/date (17 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the cost/break-even analysis for agent harnesses directly; review against lens 2/4 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/
+- title: "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part"
+- domain: ai_engineering
+- first_encountered: 2026-12-18
+- last_encountered: 2026-12-18
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author (Yu Dong)/date (15 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the pipeline-design lessons directly; review against lens 2 if confirmed; otherwise dismiss.
 - status: pending

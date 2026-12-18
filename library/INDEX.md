@@ -750,3 +750,15 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-daniotti-wachs-feng-neffke-ai-coding-diffusion | Who is using AI to code? Global diffusion and impact of generative AI | social_science, ai_engineering | accepted | arxiv:2506.08945 |
 | 2026-pinto-ai-generated-tests-verify-anything | Do AI-Generated Tests Verify Anything? | ai_engineering | accepted | arxiv:2612.22284 |
 | 2026-xu-dai-learned-safety-games-tool-agents | Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games | ai_engineering | accepted | arxiv:2612.23339 |
+| 2026-wang-favaro-clark-scaling-agent-teams | Evidence from scaling agents at Anthropic | ai_engineering | accepted | anthropic.com/institute/scaling-agents |
+| 2026-openai-enterprise-frontier-gap-2027 | AI use is accelerating. So is the gap between companies. | social_science | accepted | openai.com/index/enterprise-ai-in-2027 |
+| 2026-aitel-openai-dynamic-weird-machine-programming | Dynamic Weird Machine Programming | ai_engineering | accepted | openai.com/index/dynamic-weird-machine-programming |
+| 2026-hai-most-americans-chatbots-benefiting | Most Americans Who Use AI Chatbots Say They're Benefiting | social_science | accepted | hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting |
+| 2026-chen-openai-preserving-human-understanding | Preserving human understanding in the age of superintelligence | social_science | accepted | openai.com/index/preserving-human-understanding |
+| 2026-ball-openai-insurance-frontier-ai-governance | Is insurance the answer? | social_science | accepted | openai.com/index/is-insurance-the-answer |
+| 2026-langchain-cli-for-coding-agents | Building a CLI for coding agents | ai_engineering | accepted | langchain.com/blog/building-a-cli-for-coding-agents |
+| 2026-langchain-raven-1-trajectory-eval-model | raven-1: a model for evaluating agent trajectories | ai_engineering | accepted | langchain.com/blog/raven-1-evaluating-agent-trajectories |
+| 2026-fakhreddine-confidently-noncompliant-monitoring-limits | Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents | ai_engineering | accepted | arxiv:2612.26947 |
+| 2026-manoharan-pasqualetti-stealthy-insiders-degradation-bound | How Much Can Stealthy Insiders Degrade a Team of LLM Agents? | ai_engineering | accepted | arxiv:2612.20397 |
+| 2026-ghosh-solaiman-mapping-ai-evaluation-ecosystem | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | ai_engineering | accepted | huggingface.co/blog/mapping-evaluation-ecosystem |
+| 2026-lynch-hai-ai-cybersecurity-policy-questions | AI and Cybersecurity: Five Questions Policymakers Must Grapple With | ai_engineering | accepted | hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with |
