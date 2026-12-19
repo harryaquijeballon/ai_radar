@@ -70,3 +70,5 @@ None yet.
 ## Related entries
 
 [2026-ibmresearch-cuga-vakra-harness-config](2026-ibmresearch-cuga-vakra-harness-config.md) — related: harness engineering gains without changing the base model, via configuration rather than adapters.
+
+- **2026-12-19** — Related: [2026-belkada-qwen4-harness-adapters](2026-belkada-qwen4-harness-adapters.md) is a later, differently-trained harness adapter (single adapter trained jointly across three reasoning-effort levels, via GRPO) building on the same general technique.

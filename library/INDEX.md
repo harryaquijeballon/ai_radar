@@ -250,6 +250,18 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-huang-llm-compute-subsidy-market | When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market | social_science | accepted | arxiv:2612.28958 |
+| 2026-delriochanona-student-ai-career-expectations | How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions | social_science | accepted | arxiv:2612.29231 |
+| 2026-law-superpersuasion-normal-operation | Superpersuasion As Normal Operation | social_science | accepted | blog.cosmos-institute.org/p/superpersuasion-as-normal-operation |
+| 2026-luyten-what-additional-agents-buy | What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.28759 |
+| 2026-openai-staying-in-the-loop-oversight | Staying in the loop: Measuring human oversight of agent-mediated AI research | ai_engineering | accepted | openai.com/index/human-oversight-of-ai-research |
+| 2026-metr-hawk-open-source-eval-platform | Hawk: an open-source agent evaluation platform | ai_engineering | accepted | repo:METR/hawk |
+| 2026-belkada-qwen4-harness-adapters | The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | ai_engineering | accepted | huggingface.co/blog/qwen4-harness-adapters |
+| 2026-benallal-smolswarm-self-distillation | SmolSwarm: learning to collaborate through self-distillation | ai_engineering | accepted | huggingface.co/blog/smolswarm |
+| 2026-mccandlish-anthropic-safeguards-ai-research | Expanding our safeguards on AI research | ai_engineering | accepted | anthropic.com/news/expanding-safeguards-ai-research |
+| 2026-chen-kay-openai-intelligent-ui | How we built Intelligent UI in ChatGPT | ai_engineering | accepted | openai.com/index/how-we-built-intelligent-ui |
+| 2026-prieto-epoch-evidence-distillation | Evidence of distillation in AI models' outputs | ai_engineering, social_science | accepted | epoch.ai/publications/evidence-of-distillation |
+| 2026-anthropic-claude-conjectures-biology | Introducing Claude Conjectures | ai_engineering | accepted | anthropic.com/conjectures |
 | 2026-kim-finbert-fomc-aspects | FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma | social_science | accepted | arxiv:2612.18072 |
 | 2026-yu-chinese-genealogies-ai-pipeline | An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies | social_science, ai_engineering | accepted | arxiv:2612.18159 |
 | 2026-an-ibm-programmatic-inference | Programmatic Inference: Compiling Requests into Self-Verifying Programs | ai_engineering | accepted | huggingface.co/blog/ibm-research/programmatic-inference |
