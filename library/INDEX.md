@@ -774,3 +774,13 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-manoharan-pasqualetti-stealthy-insiders-degradation-bound | How Much Can Stealthy Insiders Degrade a Team of LLM Agents? | ai_engineering | accepted | arxiv:2612.20397 |
 | 2026-ghosh-solaiman-mapping-ai-evaluation-ecosystem | Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | ai_engineering | accepted | huggingface.co/blog/mapping-evaluation-ecosystem |
 | 2026-lynch-hai-ai-cybersecurity-policy-questions | AI and Cybersecurity: Five Questions Policymakers Must Grapple With | ai_engineering | accepted | hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with |
+| 2026-canale-patent-as-a-service-ip-tokens | Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? | social_science | accepted | arxiv:2612.28442 |
+| 2026-dompreh-automated-mpsi-fomc-sentiment | Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States | social_science | accepted | arxiv:2612.23469 |
+| 2026-epoch-china-chip-smuggling-decline | Chips smuggled to China are a shrinking share of global compute after peaking in early 2025 | social_science | accepted | epoch:china-chip-smuggling-shrinking-share |
+| 2026-epoch-ai-datacenter-build-times | Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely | social_science | accepted | epoch:ai-data-center-build-times |
+| 2026-jeong-fleetalign-embodied-multiagent-handover | FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure | ai_engineering | accepted | arxiv:2612.23083 |
+| 2026-qiao-cross-client-skill-poisoning-federated-agents | Cross-Client Skill Poisoning in Federated Agent Systems | ai_engineering | accepted | arxiv:2612.26296 |
+| 2026-zhu-gonzalez-pluribusbench-multiparty-negotiation | PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations? | ai_engineering | accepted | arxiv:2612.29306 |
+| 2026-epoch-adamczewski-inference-scaling-research-math | Testing the limits of inference scaling for research mathematics | ai_engineering | accepted | epoch:inference-scaling-research-mathematics |
+| 2026-baldinger-prompt-to-portfolio-genai-retail-investment | From Prompt to Portfolio: Generative AI and Retail Investment | social_science | accepted | arxiv:2612.17424 |
+| 2026-qian-wonderecon-llm-agent-economy-simulation | WonderEcon: An Interactive LLM-Agent System for Simulating Economies | social_science, ai_engineering | accepted | arxiv:2612.24956 |
