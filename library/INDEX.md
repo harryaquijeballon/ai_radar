@@ -250,6 +250,22 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-li-agent-disclosure-cost-aware-coordination | What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination | ai_engineering | accepted | arxiv:2612.21786 |
+| 2026-huang-more-agents-more-echo | More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows | ai_engineering | accepted | arxiv:2612.24280 |
+| 2026-song-elg-lineage-aware-governance | ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.22093 |
+| 2026-go-swelsp-symbol-indexed-navigation | SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents | ai_engineering | accepted | arxiv:2612.29124 |
+| 2026-zhang-aces-assumption-contracts-query-engines | ACES: Specializing Query Engines with AI Agents under Assumption Contracts | ai_engineering | accepted | arxiv:2612.26905 |
+| 2026-vinson-agentic-red-teaming-cyber-fraud | Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation | ai_engineering | accepted | arxiv:2612.25475 |
+| 2026-roy-multiagent-zero-trust-framework | Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation | ai_engineering | accepted | arxiv:2612.25038 |
+| 2026-xu-self-induced-livelock-agent-harnesses | Self-Induced Livelock in LLM Agent Harnesses | ai_engineering | accepted | arxiv:2612.29384 |
+| 2026-shakizada-price-of-delegating-copilot-cloud-agent | "Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent | ai_engineering | accepted | arxiv:2612.28460 |
+| 2026-zheng-evograph-skill-evolution-coding-agents | History-Aware and Scope-Constrained Skill Evolution for Coding Agents | ai_engineering | accepted | arxiv:2612.28888 |
+| 2026-li-process-rules-coding-agents-evaluation | Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability | ai_engineering | accepted | arxiv:2612.27948 |
+| 2026-yu-executable-contracts-capability-retention | Executable contracts and version selection govern capability retention in artificial intelligence agents | ai_engineering | accepted | arxiv:2612.29296 |
+| 2026-peeters-agentic-data-integration-madi-lens | Agentic Data Integration: Towards Understanding Agent-generated Code | ai_engineering | accepted | arxiv:2612.28639 |
+| 2026-weng-loghub3-agentic-cloud-observability | Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems | ai_engineering | accepted | arxiv:2612.27806 |
+| 2026-badiaimompel-acumen-package-specific-skills | acumen: optimizing package-specific agentic skills | ai_engineering | accepted | arxiv:2612.27552 |
+| 2026-ruddell-governing-ai-built-evaluation-audit-xls | Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill | ai_engineering | accepted | arxiv:2612.27668 |
 | 2026-huang-llm-compute-subsidy-market | When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market | social_science | accepted | arxiv:2612.28958 |
 | 2026-delriochanona-student-ai-career-expectations | How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions | social_science | accepted | arxiv:2612.29231 |
 | 2026-law-superpersuasion-normal-operation | Superpersuasion As Normal Operation | social_science | accepted | blog.cosmos-institute.org/p/superpersuasion-as-normal-operation |

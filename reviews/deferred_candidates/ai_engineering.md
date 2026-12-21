@@ -535,3 +535,51 @@
 - surfaced_by: watchlist:towards-data-science (feed)
 - action_needed: retry direct fetch in a future run, or have a human read and confirm the pipeline-design lessons directly; review against lens 2 if confirmed; otherwise dismiss.
 - status: pending
+
+### https://arxiv.org/abs/2612.29125
+- title: CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels
+- domain: ai_engineering
+- first_encountered: 2026-12-21
+- last_encountered: 2026-12-21
+- source_type: academic
+- reason_class: relevance_requires_judgment
+- reason: Appeared in today's cs.SE listing (submitted 17 Dec 2026); an agentic-harness-plus-formal-verification pattern for GPU kernel generation, on lens 4/6, but not read in full this run to confirm transferability beyond the CUDA/Rust niche.
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper and judge whether the verification-harness pattern generalizes beyond CUDA kernel generation; archive against lens 4/6 if confirmed.
+- status: pending
+
+### https://arxiv.org/abs/2612.28153
+- title: LLM-Based Automated Penetration Testing
+- domain: ai_engineering
+- first_encountered: 2026-12-21
+- last_encountered: 2026-12-21
+- source_type: academic
+- reason_class: relevance_requires_judgment
+- reason: Appeared in today's cs.SE listing (submitted ~17 Dec 2026); squarely on lens 6 (security) by title, but not read in full this run to confirm method and quantified results.
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper and confirm the pentesting-agent method and any quantified results before archiving against lens 6.
+- status: pending
+
+### https://arxiv.org/abs/2612.27693
+- title: "Demo: Blocking Silent Safety Regressions in Prompt Optimization for Health AI"
+- domain: ai_engineering
+- first_encountered: 2026-12-21
+- last_encountered: 2026-12-21
+- source_type: academic
+- reason_class: relevance_requires_judgment
+- reason: Appeared in today's cs.SE listing (Barreto-Ojeda, Arnold); a safety-regression-detection method for prompt optimization, on lens 4, but a demo paper not read in full this run to confirm generality beyond Health AI.
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper and judge whether the safety-regression-detection method generalizes beyond the Health AI demo; archive against lens 4 if confirmed.
+- status: pending
+
+### https://arxiv.org/abs/2612.28863
+- title: "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"
+- domain: ai_engineering
+- first_encountered: 2026-12-21
+- last_encountered: 2026-12-21
+- source_type: academic
+- reason_class: relevance_requires_judgment
+- reason: Appeared in today's cs.SE listing (Zhu, Wang, Wu et al.); an agent-evaluation benchmark squarely on lens 4, but not read in full this run to confirm quantified results.
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper and confirm the benchmark's quantified findings before archiving against lens 4.
+- status: pending
