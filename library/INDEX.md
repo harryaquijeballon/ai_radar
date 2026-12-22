@@ -250,6 +250,23 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-shi-noisy-text-rag | Noisy Text in RAG: Typos, OCR, and the Gap Classical Spell-Check Leaves | ai_engineering | accepted | towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves |
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
+| 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-backus-ai-negotiators-ebay | AI Negotiators on eBay: Market Data versus General Intelligence | social_science, ai_engineering | accepted | arxiv:2612.31168 |
+| 2026-jin-wu-genai-temporal-coordination | From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams | social_science, ai_engineering | accepted | arxiv:2612.32963 |
+| 2026-lichtinger-ai-distribution-prosperity | AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality | social_science | accepted | arxiv:2612.29597 |
+| 2026-querabofarull-economic-world-models | A scalable architecture for learning economic world models | social_science, ai_engineering | accepted | arxiv:2612.31123 |
+| 2026-machacek-automated-occupational-regulation-agents | Automated Collection of Data on Occupational Regulation Using AI Agents | social_science, ai_engineering | accepted | arxiv:2612.33717 |
+| 2026-husain-saha-lies-damned-lies-ai-benchmarks | Lies, Damned Lies, and AI Benchmarks | ai_engineering | accepted | hamel.dev/blog/posts/benchmarks |
+| 2026-anthropic-speed-limit-ai-self-improvement | Piloting a speed limit on AI self-improvement | ai_engineering | accepted | anthropic.com/news/piloting-a-speed-limit |
+| 2026-asirvatham-mokski-judgement-bubble | The judgement bubble | social_science | accepted | openai.com/index/the-judgement-bubble |
+| 2026-drezner-langchain-persistent-agent-patterns | Patterns for Building Persistent Agents | ai_engineering | accepted | langchain.com/blog/patterns-for-building-persistent-agents |
+| 2026-jetwani-vlm-parsing-reward-design | How VLMs Learn to Parse: SFT, RL and Reward Design | ai_engineering | accepted | llamaindex.ai/blog/training-how-vlms-learn-to-parse |
+| 2026-epoch-spire-dread-mode-human-gap | GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human | ai_engineering | accepted | epoch.ai/data-insights/slay-the-spire-2-dread-mode |
+| 2026-liu-harness-transferability-llm-agents | Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It? | ai_engineering | accepted | arxiv:2612.33451 |
+| 2026-jin-sun-verification-stopping-asymmetry | The Verification-Stopping Asymmetry in Long-Horizon Coding Agents | ai_engineering | accepted | arxiv:2612.31933 |
+| 2026-zhang-who-guards-the-gatekeepers | Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents | ai_engineering | accepted | arxiv:2612.34508 |
+| 2026-gallinelli-rag-epistemic-drift | When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation | ai_engineering | accepted | arxiv:2612.34833 |
+| 2026-wang-same-cap-twice-tokens-cost-matched-rankings | Same Cap, Twice the Tokens: When Published Tables Can and Cannot Certify Cost-Matched Rankings | ai_engineering | accepted | arxiv:2612.34992 |
 | 2026-li-agent-disclosure-cost-aware-coordination | What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination | ai_engineering | accepted | arxiv:2612.21786 |
 | 2026-huang-more-agents-more-echo | More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows | ai_engineering | accepted | arxiv:2612.24280 |
 | 2026-song-elg-lineage-aware-governance | ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.22093 |
