@@ -251,6 +251,24 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-caton-schuler-vallier-stateless-ai-traders | Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions | social_science, ai_engineering | accepted | arxiv:2612.32070 |
+| 2026-deepmind-real-time-security-oversight-agents | Bringing real-time security oversight to AI agents | ai_engineering | accepted | deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents |
+| 2026-openai-safety-cases-update-december | An update on OpenAI's approach to safety cases | ai_engineering | accepted | openai.com/index/openai-safety-cases-update |
+| 2026-willison-safehttpx-url-fetching-security | Fetching and streaming user-provided URLs with safehttpx | ai_engineering | accepted | simonwillison.net/2026/Dec/21/safehttpx-evaluation |
+| 2026-anthropic-arm-model-hardware-standard | Advancing the Model Hardware Standard with Arm | ai_engineering | accepted | anthropic.com/news/model-hardware-standard-arm |
+| 2026-anthropic-constitution-v2 | Updating Claude's constitution | ai_engineering | accepted | anthropic.com/news/updating-claudes-constitution |
+| 2026-anthropic-aligning-claude-approach | Sharing our current approach to aligning Claude | ai_engineering | accepted | anthropic.com/research/aligning-claude |
+| 2026-openai-gpt-ada-physics-research | GPT-Ada helps physicists make progress on decades-old problems | ai_engineering | accepted | openai.com/index/gpt-ada-physics |
+| 2026-liu-anatomy-agent-specific-bugs | An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.32710 |
+| 2026-chen-broken-promises-erc8004-agent-abuse | Broken Promises: Agent Abuse in the ERC-8004 Ecosystem | ai_engineering | accepted | arxiv:2612.34920 |
+| 2026-chaurasia-rl-agents-frozen-llms | Reinforcement Learning for AI Agents with Frozen LLMs | ai_engineering | accepted | arxiv:2612.31743 |
+| 2026-hu-exclusive-channel-allocation-agent-memory | Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization | ai_engineering | accepted | arxiv:2612.34481 |
+| 2026-wang-openteam-small-agent-coordination | Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents | ai_engineering | accepted | arxiv:2612.31619 |
+| 2026-metr-amazon-ergo-review | Summary of METR's review of evidence regarding Amazon Ergo | ai_engineering | accepted | metr.org/blog/2026-12-22-amazon-ergo |
+| 2026-epoch-yen-laptop-open-models-eci-gap | Frontier AI performance arrives in laptop-sized open models approximately 11 months later | ai_engineering | accepted | epoch.ai/data-insights/laptop-open-models-eci-gap |
+| 2026-epoch-heydemann-nvidia-euv-capacity-share | Nvidia's AI chips are taking up a growing share of the world's EUV chip-printing capacity | social_science | accepted | epoch.ai/data-insights/nvidia-euv-capacity-share |
+| 2026-langchain-company-coding-agent | How to build a company coding agent | ai_engineering | accepted | langchain.com/blog/how-to-build-a-company-coding-agent |
+| 2026-llamaindex-ocria-1-7-document-parsing | Introducing OCRia-1.7 | ai_engineering | accepted | llamaindex.ai/blog/introducing-ocria-1-7 |
 | 2026-backus-ai-negotiators-ebay | AI Negotiators on eBay: Market Data versus General Intelligence | social_science, ai_engineering | accepted | arxiv:2612.31168 |
 | 2026-jin-wu-genai-temporal-coordination | From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams | social_science, ai_engineering | accepted | arxiv:2612.32963 |
 | 2026-lichtinger-ai-distribution-prosperity | AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality | social_science | accepted | arxiv:2612.29597 |

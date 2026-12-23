@@ -86,8 +86,9 @@ promotional vendor posts rejected elsewhere in this library.
 
 ## Updates
 
-None yet.
+- **2026-12-23** — Companion engineering deep-dive published the same week: "How we built raven-1 to evaluate million-token agent trajectories" (langchain.com/blog/how-we-built-raven-1-million-token-trajectories), covering implementation detail behind this entry's model; no new capability or benchmark claims beyond what is already summarized above.
 
 ## Related entries
 
 - [2026-langchain-cli-for-coding-agents](2026-langchain-cli-for-coding-agents.md) — same company, same week, a companion CLI-design post for the agents whose trajectories raven-1 evaluates.
+- [2026-langchain-company-coding-agent](2026-langchain-company-coding-agent.md) — companion reference architecture for the agents raven-1 is built to evaluate.
