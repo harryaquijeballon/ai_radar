@@ -572,6 +572,54 @@
 - action_needed: read the full paper and judge whether the safety-regression-detection method generalizes beyond the Health AI demo; archive against lens 4 if confirmed.
 - status: pending
 
+### https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/
+- title: How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown
+- domain: ai_engineering
+- first_encountered: 2026-12-24
+- last_encountered: 2026-12-24
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author (Ibrahim Salami)/date (22 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the pause/resume checkpointing mechanism directly; review against lens 2/6 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/
+- title: 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals
+- domain: ai_engineering
+- first_encountered: 2026-12-24
+- last_encountered: 2026-12-24
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its RSS feed confirms this title/author (Nidhin Karunakaran Ponon)/date (23 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm whether the 7 steps carry evidence beyond general advice directly; review against lens 4/8 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://borischerny.com/ai/2026/12/21/software-singularity.html
+- title: We are entering the software singularity
+- domain: ai_engineering
+- first_encountered: 2026-12-24
+- last_encountered: 2026-12-24
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: borischerny.com is not on the egress allowlist; relayed via a Simon Willison quote post (23 Dec 2026) describing Claude's rising share of Anthropic's merged code since Claude Code's Feb 2025 launch and a shortened roadmap cadence.
+- surfaced_by: watchlist:simon-willison
+- action_needed: approve borischerny.com for the allowlist, or have a human read and confirm the quantified code-share and roadmap-cadence claims directly; review against lens 7 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://artificialanalysis.ai/articles/frontiercode
+- title: "Announcing FrontierCode on Artificial Analysis: can AI models write code maintainers would merge?"
+- domain: ai_engineering
+- first_encountered: 2026-12-24
+- last_encountered: 2026-12-24
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: artificialanalysis.ai is not allowlisted; open search describes FrontierCode 1.1, an independent benchmark on whether maintainers would merge a model's code change, with leading models failing over 40%; exact date unconfirmed.
+- surfaced_by: open search (evaluation/independent-benchmark lens)
+- action_needed: approve artificialanalysis.ai for the allowlist, or have a human read and confirm the methodology and exact publication date directly; otherwise dismiss.
+- status: pending
+
 ### https://arxiv.org/abs/2612.28863
 - title: "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents"
 - domain: ai_engineering

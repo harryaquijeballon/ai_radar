@@ -251,6 +251,23 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-aparicio-zofio-human-baseline-paradox | Measuring Intelligence in Markets: The Human Baseline Paradox | social_science | accepted | arxiv:2612.32430 |
+| 2026-zhang-xu-jagged-ai-capabilities-pricing | Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities | social_science, ai_engineering | accepted | arxiv:2612.37404 |
+| 2026-rutzer-semantic-disruption-index | Measuring Disruptive Innovation with Semantic Links | social_science | accepted | arxiv:2612.37567 |
+| 2026-sharma-shah-agent-operating-system-spec | The Agent Operating System (AOS): Layer Definitions and Control Plane Specification | ai_engineering | accepted | arxiv:2612.32076 |
+| 2026-su-hat-rag-industrial-qa | HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering | ai_engineering | accepted | arxiv:2612.37492 |
+| 2026-wu-bayesian-fault-diagnosis-multiagent | Multi-Level Fault Diagnosis for LLM-based Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.36100 |
+| 2026-wen-contextprov-provenance-diagnosis | ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems | ai_engineering | accepted | arxiv:2612.37271 |
+| 2026-wang-finmas-prompt-injection-topology | FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems | ai_engineering | accepted | arxiv:2612.35728 |
+| 2026-geradts-agent-forensics-identifiability | When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics | ai_engineering | accepted | arxiv:2612.35142 |
+| 2026-pate-moltbook-agent-language-convergence | Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook | social_science, ai_engineering | accepted | arxiv:2612.31617 |
+| 2026-chen-handoff-kv-cache-migration | Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents | ai_engineering | accepted | arxiv:2612.34363 |
+| 2026-langchain-how-current-models-misbehave | How current models misbehave | ai_engineering | accepted | langchain.com/blog/how-current-models-misbehave |
+| 2026-carvalho-llm-judges-regulatory-impact-assessments | Weighing the scales: Language models as judges of regulatory impact assessments | social_science, ai_engineering | accepted | arxiv:2612.37043 |
+| 2026-chen-permission-requests-automated-approval | Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated | ai_engineering | accepted | arxiv:2612.36092 |
+| 2026-zhang-verifier-gaming-self-improving-agents | Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents | ai_engineering | accepted | arxiv:2612.36177 |
+| 2026-chen-paysem-x402-agent-payment-defects | The Price of Autonomy: Defining and Detecting Defects in the x402 Agent Payment Ecosystem | ai_engineering | accepted | arxiv:2612.36511 |
+| 2026-thakur-vedula-shared-judge-divergence | Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels | ai_engineering | accepted | arxiv:2612.36354 |
 | 2026-caton-schuler-vallier-stateless-ai-traders | Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions | social_science, ai_engineering | accepted | arxiv:2612.32070 |
 | 2026-deepmind-real-time-security-oversight-agents | Bringing real-time security oversight to AI agents | ai_engineering | accepted | deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents |
 | 2026-openai-safety-cases-update-december | An update on OpenAI's approach to safety cases | ai_engineering | accepted | openai.com/index/openai-safety-cases-update |

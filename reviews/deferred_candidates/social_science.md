@@ -478,3 +478,15 @@
 - surfaced_by: open search (economic growth/productivity lens)
 - action_needed: retry direct fetch in a future run, or have a human confirm the exact findings and publication date directly; review against lenses 1/2/3 if confirmed; note the Google-partnership vendor caveat if archived.
 - status: pending
+
+### https://www.bea.gov/sites/default/files/papers/BEA-WP2026-3.pdf
+- title: BEA Working Paper WP2026-3 (revisiting the IT productivity paradox for AI)
+- domain: social_science
+- first_encountered: 2026-12-24
+- last_encountered: 2026-12-24
+- source_type: academic
+- reason_class: access_or_license_unclear
+- reason: bea.gov is not allowlisted; open search describes a US Bureau of Economic Analysis staff paper on AI use, growth, and labour markets, finding AI productivity-enhancing and input-saving; exact publication date unconfirmed.
+- surfaced_by: open search (economic growth/productivity lens)
+- action_needed: approve bea.gov for the allowlist, or have a human read and confirm the findings and exact publication date directly; otherwise dismiss.
+- status: pending
