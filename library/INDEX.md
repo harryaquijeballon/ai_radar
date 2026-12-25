@@ -251,6 +251,22 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-camacho-missing-first-rung-young-workers | The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT | social_science | accepted | arxiv:2612.39375 |
+| 2026-lundgren-genai-diplomacy-un | Generative AI in diplomacy: Evidence from the United Nations | social_science | accepted | arxiv:2612.38665 |
+| 2026-ramani-zhang-adversarial-hiring | Adversarial Hiring | social_science | accepted | arxiv:2612.38607 |
+| 2026-pandey-tell-not-cartel-algorithmic-pricing | A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion | social_science | accepted | arxiv:2612.37828 |
+| 2026-klotz-blinded-ai-agent-replications | Replications and specification range analyses with selectively blinded AI agents | social_science, ai_engineering | accepted | arxiv:2612.38654 |
+| 2026-wang-fred-sembench-macro-data-reliability | FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data | social_science, ai_engineering | accepted | arxiv:2612.38919 |
+| 2026-elmokashfi-three-level-agent-evaluation | Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production | ai_engineering | accepted | arxiv:2612.38007 |
+| 2026-fluh-masif-information-flow-control | Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems | ai_engineering | accepted | arxiv:2612.37946 |
+| 2026-chen-semantic-checkpoints-agent-handoffs | Wait or Sync: The Exact Success Exponent and Capacity of Semantic Checkpoints for Agent Handoffs | ai_engineering | accepted | arxiv:2612.39148 |
+| 2026-huynh-vibe-it-code-contribution-tracking | Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions | ai_engineering | accepted | arxiv:2612.39567 |
+| 2026-dubey-production-engineering-benchmark | Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems | ai_engineering | accepted | arxiv:2612.37838 |
+| 2026-zhai-agent-framework-code-smells | From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks | ai_engineering | accepted | arxiv:2612.36371 |
+| 2026-paz-skillspector-prepublication-security-control | SkillSpector: A Pre-Publication Security Control for Agent Skills | ai_engineering | accepted | arxiv:2612.38115 |
+| 2026-swazinna-llm-answer-instability | Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability | ai_engineering | accepted | arxiv:2612.39664 |
+| 2026-anthropic-oss-scanner-vulnerability-patching | OSS Scanner: Early results and updates | ai_engineering | accepted | anthropic.com/research/oss-scanner-dec-2026 |
+| 2026-anthropic-ai-changing-ai-research | How AI is changing AI research | ai_engineering | accepted | anthropic.com/research/ai-changing-ai-research |
 | 2026-aparicio-zofio-human-baseline-paradox | Measuring Intelligence in Markets: The Human Baseline Paradox | social_science | accepted | arxiv:2612.32430 |
 | 2026-zhang-xu-jagged-ai-capabilities-pricing | Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities | social_science, ai_engineering | accepted | arxiv:2612.37404 |
 | 2026-rutzer-semantic-disruption-index | Measuring Disruptive Innovation with Semantic Links | social_science | accepted | arxiv:2612.37567 |
