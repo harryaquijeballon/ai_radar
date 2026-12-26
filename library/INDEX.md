@@ -868,3 +868,15 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-epoch-adamczewski-inference-scaling-research-math | Testing the limits of inference scaling for research mathematics | ai_engineering | accepted | epoch:inference-scaling-research-mathematics |
 | 2026-baldinger-prompt-to-portfolio-genai-retail-investment | From Prompt to Portfolio: Generative AI and Retail Investment | social_science | accepted | arxiv:2612.17424 |
 | 2026-qian-wonderecon-llm-agent-economy-simulation | WonderEcon: An Interactive LLM-Agent System for Simulating Economies | social_science, ai_engineering | accepted | arxiv:2612.24956 |
+| 2026-openai-eim1-surprising-agent-behavior | A Sonnet for Another Machine | ai_engineering, social_science | accepted | openai.com/index/surprising-agent-behavior-in-eim1 |
+| 2026-liu-mcpfix-protocol-issues | Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development | ai_engineering | accepted | arxiv:2612.38522 |
+| 2026-santosgrueiro-ephemeral-software-ci-agents | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | ai_engineering | accepted | arxiv:2612.41217 |
+| 2026-qin-xie-repodiet-code-deletion | Coding Agents Can Write Code. Can They Delete It? | ai_engineering | accepted | arxiv:2612.39207 |
+| 2026-zhang-xu-entering-the-index-benchmark-goodhart | Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard? | ai_engineering, social_science | accepted | arxiv:2612.40417 |
+| 2026-mollick-machines-built-in-my-sleep | Machines I Built in My Sleep | social_science, ai_engineering | accepted | oneusefulthing.org/p/machines-i-built-in-my-sleep |
+| 2026-duch-guenther-low-silicon-politics-swiss-referendums | Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts | social_science | accepted | arxiv:2612.41197 |
+| 2026-heo-jang-youth-employment-ai-exposed-korea | Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea | social_science | accepted | arxiv:2612.40114 |
+| 2026-alami-abdeen-tiwari-last-line-of-code-sandwich-model | The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding | ai_engineering | accepted | arxiv:2612.41096 |
+| 2026-li-watermark-partial-identification-coding-agents | Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents | ai_engineering | accepted | arxiv:2612.41014 |
+| 2026-scheidegger-surbek-kritik-neuronalen-vernunft | Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models | social_science | accepted | arxiv:2612.39990 |
+| 2026-dias-vibe-coding-virtue | Vibe Coding Virtue: What I've Learned from Using AI to Try to Live Well | social_science | accepted | blog.cosmos-institute.org/p/vibe-coding-virtue |
