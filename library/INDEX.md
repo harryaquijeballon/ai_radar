@@ -880,3 +880,10 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-li-watermark-partial-identification-coding-agents | Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents | ai_engineering | accepted | arxiv:2612.41014 |
 | 2026-scheidegger-surbek-kritik-neuronalen-vernunft | Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models | social_science | accepted | arxiv:2612.39990 |
 | 2026-dias-vibe-coding-virtue | Vibe Coding Virtue: What I've Learned from Using AI to Try to Live Well | social_science | accepted | blog.cosmos-institute.org/p/vibe-coding-virtue |
+| 2026-gonzalez-bayesian-networks-argentina-inflation | Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks | social_science | accepted | arxiv:2612.32519 |
+| 2026-willison-sholto-douglas-self-imposed-rules | Quoting Sholto Douglas: Claude's self-imposed rules are the biggest blocker to internal productivity | ai_engineering | accepted | simonwillison.net/2026/Dec/26/sholto-douglas |
+| 2026-yin-evaluator-task-completion-attribution | How Do We Know the Evaluator Didn't Complete the Task Itself? | ai_engineering | accepted | arxiv:2612.38321 |
+| 2026-wang-fofbench-unsafe-goal-seeking | Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | ai_engineering | accepted | arxiv:2612.40708 |
+| 2026-zhu-mit-no-claude-license | The Impact of the MIT + NO CLAUDE License | ai_engineering, social_science | accepted | arxiv:2612.40448 |
+| 2026-qu-diffscope-overeager-coding-agents | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | ai_engineering | accepted | arxiv:2612.39844 |
+| 2026-sun-state-in-plain-words-agent-handoffs | State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs | ai_engineering | accepted | arxiv:2612.40097 |

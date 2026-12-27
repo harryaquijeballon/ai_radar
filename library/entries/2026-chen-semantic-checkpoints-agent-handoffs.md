@@ -63,4 +63,4 @@ None yet.
 
 ## Related entries
 
-None yet.
+- [2026-sun-state-in-plain-words-agent-handoffs](2026-sun-state-in-plain-words-agent-handoffs.md) — related: both concern information fidelity across LLM agent handoffs.
