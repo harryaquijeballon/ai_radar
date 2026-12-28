@@ -631,3 +631,27 @@
 - surfaced_by: watchlist:arxiv-cs.SE (recent listing)
 - action_needed: read the full paper and confirm the benchmark's quantified findings before archiving against lens 4.
 - status: pending
+
+### https://arxiv.org/abs/2612.40337
+- title: "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"
+- domain: ai_engineering
+- first_encountered: 2026-12-28
+- last_encountered: 2026-12-28
+- source_type: academic
+- reason_class: verification_insufficient
+- reason: Appeared in today's cs.SE listing (submitted 24 Dec 2026); a neuro-symbolic LLM+program-synthesis spec-extraction method on lens 4, but the abstract gives no quantified results (only "improves over baseline").
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper for quantified Defects4J results before archiving against lens 4.
+- status: pending
+
+### https://arxiv.org/abs/2612.40696
+- title: "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking"
+- domain: ai_engineering
+- first_encountered: 2026-12-28
+- last_encountered: 2026-12-28
+- source_type: academic
+- reason_class: relevance_requires_judgment
+- reason: Appeared in today's cs.SE listing (submitted 24 Dec 2026); strong quantified SAST-triage results (TriGuard), but the abstract never confirms LLM/agent involvement despite calling it "agentic" — on-profile only if AI-based.
+- surfaced_by: watchlist:arxiv-cs.SE (recent listing)
+- action_needed: read the full paper to confirm whether TriGuard is LLM/agent-based; archive against lens 4/6 if confirmed, otherwise dismiss as off-profile classical static analysis.
+- status: pending

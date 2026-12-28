@@ -887,3 +887,11 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-zhu-mit-no-claude-license | The Impact of the MIT + NO CLAUDE License | ai_engineering, social_science | accepted | arxiv:2612.40448 |
 | 2026-qu-diffscope-overeager-coding-agents | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | ai_engineering | accepted | arxiv:2612.39844 |
 | 2026-sun-state-in-plain-words-agent-handoffs | State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs | ai_engineering | accepted | arxiv:2612.40097 |
+| 2026-nikanjam-mem-gepa-mutation-memory | MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | ai_engineering | accepted | arxiv:2612.40020 |
+| 2026-ma-metamorphic-prompt-injection-spr | Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection | ai_engineering | accepted | arxiv:2612.40396 |
+| 2026-qiu-all-gates-green-automated-checks | All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation | ai_engineering | accepted | arxiv:2612.40769 |
+| 2026-chen-mif-diag-fault-diagnosis | MIF-Diag: LLM-Based Metric-Log Fusion for Metrics-Insufficient Fault Diagnosis in Big-Data Platforms | ai_engineering | accepted | arxiv:2612.41219 |
+| 2026-hong-pcrr-coding-agent-regression | Patch-Conditioned Regression Recovery from Partial Success in Coding Agents | ai_engineering | accepted | arxiv:2612.41320 |
+| 2026-mehboob-spec-decay-openspec | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | ai_engineering | accepted | arxiv:2612.40537 |
+| 2026-xiao-3dgameagentbench-requirement-persistence | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | ai_engineering | accepted | arxiv:2612.41291 |
+| 2026-ronacher-willison-endings-beginnings | Endings and Beginnings | social_science | accepted | simonwillison.net/2026/Dec/27/endings-and-beginnings |

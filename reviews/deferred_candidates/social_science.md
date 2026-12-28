@@ -387,24 +387,24 @@
 - title: Miracle or Myth? Assessing the Macroeconomic Productivity Gains from Artificial Intelligence
 - domain: social_science
 - first_encountered: 2026-11-28
-- last_encountered: 2026-12-15
+- last_encountered: 2026-12-28
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; distinct DOI (b524a072-en) from the archived G7 paper (a5319ab5-en) — likely a separate companion paper with a lower TFP estimate per search snippets.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: retry direct fetch in a future run, or have a human confirm the exact publication date and findings directly, and whether it duplicates the archived G7 paper; otherwise dismiss.; 12-05: same (403).; 12-07: same (403).
+- action_needed: retry direct fetch in a future run, or have a human confirm the exact publication date and findings directly, and whether it duplicates the archived G7 paper; otherwise dismiss.; 12-05: same (403).; 12-07: same (403).; 12-28: same.
 - status: pending
 
 ### https://www.oecd.org/en/publications/the-impact-of-artificial-intelligence-on-productivity-distribution-and-growth_8d900037-en.html
 - title: The impact of artificial intelligence on productivity, distribution and growth
 - domain: social_science
 - first_encountered: 2026-11-29
-- last_encountered: 2026-12-15
+- last_encountered: 2026-12-28
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: retry direct fetch in a future run, or have a human confirm date/findings directly and whether it duplicates the archived G7 or pending "Miracle or Myth" papers; otherwise dismiss.; 12-07: same (403).
+- action_needed: retry direct fetch in a future run, or have a human confirm date/findings directly and whether it duplicates the archived G7 or pending "Miracle or Myth" papers; otherwise dismiss.; 12-07: same (403).; 12-28: same.
 - status: pending
 
 ### https://conference.nber.org/confer/2026/SI2026/ML/ludwig1.pdf
@@ -471,12 +471,12 @@
 - title: AI adoption is widespread but still shallow - Evidence from the new Global Economic Survey on AI
 - domain: social_science
 - first_encountered: 2026-12-14
-- last_encountered: 2026-12-16
+- last_encountered: 2026-12-28
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe a 62-country OECD/Google/Ipsos survey launched 11 Dec 2026, quantifying consumer-vs-workplace AI use gaps and a 0.2-0.6pp MFP estimate.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: retry direct fetch in a future run, or have a human confirm the exact findings and publication date directly; review against lenses 1/2/3 if confirmed; note the Google-partnership vendor caveat if archived.
+- action_needed: retry direct fetch in a future run, or have a human confirm the exact findings and publication date directly; review against lenses 1/2/3 if confirmed; note the Google-partnership vendor caveat if archived.; 12-28: same (403).
 - status: pending
 
 ### https://www.bea.gov/sites/default/files/papers/BEA-WP2026-3.pdf
