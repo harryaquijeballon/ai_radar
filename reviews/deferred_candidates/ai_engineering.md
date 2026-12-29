@@ -600,7 +600,7 @@
 - title: We are entering the software singularity
 - domain: ai_engineering
 - first_encountered: 2026-12-24
-- last_encountered: 2026-12-24
+- last_encountered: 2026-12-29
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: borischerny.com is not on the egress allowlist; relayed via a Simon Willison quote post (23 Dec 2026) describing Claude's rising share of Anthropic's merged code since Claude Code's Feb 2025 launch and a shortened roadmap cadence.

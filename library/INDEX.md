@@ -895,3 +895,6 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-mehboob-spec-decay-openspec | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | ai_engineering | accepted | arxiv:2612.40537 |
 | 2026-xiao-3dgameagentbench-requirement-persistence | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | ai_engineering | accepted | arxiv:2612.41291 |
 | 2026-ronacher-willison-endings-beginnings | Endings and Beginnings | social_science | accepted | simonwillison.net/2026/Dec/27/endings-and-beginnings |
+| 2026-metr-anthropic-agent-control-assessment | Independent Assessment of Anthropic's Agent Control and Monitoring Systems | ai_engineering | accepted | metr.org/blog/2026-12-22-anthropic-control-assessment |
+| 2026-metr-anthropic-worst-case-misalignment | Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models | ai_engineering | accepted | metr.org/blog/2026-12-22-anthropic-alignment-assessment |
+| 2026-das-epoch-ai-us-adults-midterms | How US Adults Used AI for the 2026 Midterms | social_science | accepted | epoch.ai/publications/how-us-adults-used-ai-2026-midterms |

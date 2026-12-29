@@ -375,7 +375,7 @@
 - title: Artificial Intelligence and the US Economy: Current Evidence
 - domain: social_science
 - first_encountered: 2026-11-27
-- last_encountered: 2026-11-28
+- last_encountered: 2026-12-29
 - source_type: academic
 - reason_class: access_or_license_unclear
 - reason: federalreserve.gov is not on profiles/egress_allowlist.md; open-search summary describes a Nov 2026 Fed staff paper finding small aggregate AI productivity effects so far, concentrated in data-center investment
@@ -399,7 +399,7 @@
 - title: The impact of artificial intelligence on productivity, distribution and growth
 - domain: social_science
 - first_encountered: 2026-11-29
-- last_encountered: 2026-12-28
+- last_encountered: 2026-12-29
 - source_type: primary
 - reason_class: access_or_license_unclear
 - reason: oecd.org is allowlisted but this URL returned HTTP 403 this run; search snippets describe AI as a general-purpose technology that could revive productivity growth; exact publication date and findings unconfirmed without a direct fetch.
@@ -483,10 +483,22 @@
 - title: BEA Working Paper WP2026-3 (revisiting the IT productivity paradox for AI)
 - domain: social_science
 - first_encountered: 2026-12-24
-- last_encountered: 2026-12-24
+- last_encountered: 2026-12-29
 - source_type: academic
 - reason_class: access_or_license_unclear
 - reason: bea.gov is not allowlisted; open search describes a US Bureau of Economic Analysis staff paper on AI use, growth, and labour markets, finding AI productivity-enhancing and input-saving; exact publication date unconfirmed.
 - surfaced_by: open search (economic growth/productivity lens)
-- action_needed: approve bea.gov for the allowlist, or have a human read and confirm the findings and exact publication date directly; otherwise dismiss.
+- action_needed: approve bea.gov for the allowlist, or have a human read and confirm the findings and exact publication date directly; otherwise dismiss.; 12-29: re-encountered via open search, same result.
+- status: pending
+
+### https://docs.iza.org/dp19189.pdf
+- title: Research Output in the Age of AI: Early Evidence from Economics and the Social Sciences
+- domain: social_science, ai_engineering
+- first_encountered: 2026-12-29
+- last_encountered: 2026-12-29
+- source_type: academic
+- reason_class: access_or_license_unclear
+- reason: iza.org not on the egress allowlist; IZA DP 19189 (Bargain & Lo Bue, Dec 2026) studies generative-AI/coding-agent effects on economics research output across 12 working-paper series; full findings unread.
+- surfaced_by: open search (AI applied to social-science research / lens 6)
+- action_needed: approve iza.org for the allowlist (a source proposal is already pending), or have a human read and confirm the findings and exact publication date directly; otherwise dismiss.
 - status: pending
