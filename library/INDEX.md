@@ -251,6 +251,15 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-levyyeyati-age-meets-ai-automation-speed | Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation | social_science | accepted | arxiv:2612.44049 |
+| 2026-eckardt-geiecke-ai-reach-at-work | The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews | social_science | accepted | arxiv:2612.42986 |
+| 2026-lore-kharlapenko-llm-auction-collusion | Inference limits tacit collusion among language-model sellers in a uniform-price auction | social_science | accepted | arxiv:2612.44627 |
+| 2026-ayaou-duplicate-tool-call-approvals | Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks | ai_engineering | accepted | arxiv:2612.44732 |
+| 2026-wang-sharednet-drac-communication-failures | How Does Communication Fail in Distributed Runtime Agent Coordination? | ai_engineering | accepted | arxiv:2612.43804 |
+| 2026-chen-noted-not-checked-evidence-search | Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence | ai_engineering | accepted | arxiv:2612.43858 |
+| 2026-zhao-verdict-causal-failure-attribution | VERDICT: Verification-based Diagnosis via Causal Topology for Multi-Agent Failure Attribution | ai_engineering | accepted | arxiv:2612.43098 |
+| 2026-udrescu-agent-work-recorded-as-human | Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption | social_science, ai_engineering | accepted | arxiv:2612.41889 |
+| 2026-abifadel-agent-journal-retrospective-trust | How Far Can Agents' Journals and Retrospectives Be Trusted? An Empirical Study of Control Incidents in Production LLM-Powered Agents | ai_engineering | accepted | arxiv:2612.43023 |
 | 2026-camacho-missing-first-rung-young-workers | The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT | social_science | accepted | arxiv:2612.39375 |
 | 2026-lundgren-genai-diplomacy-un | Generative AI in diplomacy: Evidence from the United Nations | social_science | accepted | arxiv:2612.38665 |
 | 2026-ramani-zhang-adversarial-hiring | Adversarial Hiring | social_science | accepted | arxiv:2612.38607 |

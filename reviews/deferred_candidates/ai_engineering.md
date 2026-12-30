@@ -644,6 +644,30 @@
 - action_needed: read the full paper for quantified Defects4J results before archiving against lens 4.
 - status: pending
 
+### https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/
+- title: Estimating the True Quality of Your AI Application With an Imperfect LLM Judge
+- domain: ai_engineering
+- first_encountered: 2026-12-30
+- last_encountered: 2026-12-30
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its feed confirms this title/author (Mariya Mansurova)/date (29 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the LLM-judge-uncertainty method directly; review against lens 4 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-1-57x-more-distinct/
+- title: A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct
+- domain: ai_engineering
+- first_encountered: 2026-12-30
+- last_encountered: 2026-12-30
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its feed confirms this title/author (Daniel Miller)/date (29 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the prompt-design evaluation method directly; review against lens 2/4 if confirmed; otherwise dismiss.
+- status: pending
+
 ### https://arxiv.org/abs/2612.40696
 - title: "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking"
 - domain: ai_engineering
