@@ -648,24 +648,48 @@
 - title: Estimating the True Quality of Your AI Application With an Imperfect LLM Judge
 - domain: ai_engineering
 - first_encountered: 2026-12-30
-- last_encountered: 2026-12-30
+- last_encountered: 2026-12-31
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its feed confirms this title/author (Mariya Mansurova)/date (29 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the LLM-judge-uncertainty method directly; review against lens 4 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the LLM-judge-uncertainty method directly; review against lens 4 if confirmed; otherwise dismiss.; 12-31: re-encountered via feed, still 403.
 - status: pending
 
 ### https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-1-57x-more-distinct/
 - title: A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct
 - domain: ai_engineering
 - first_encountered: 2026-12-30
-- last_encountered: 2026-12-30
+- last_encountered: 2026-12-31
 - source_type: commentary
 - reason_class: access_or_license_unclear
 - reason: towardsdatascience.com is allowlisted and its feed confirms this title/author (Daniel Miller)/date (29 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
 - surfaced_by: watchlist:towards-data-science (feed)
-- action_needed: retry direct fetch in a future run, or have a human read and confirm the prompt-design evaluation method directly; review against lens 2/4 if confirmed; otherwise dismiss.
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the prompt-design evaluation method directly; review against lens 2/4 if confirmed; otherwise dismiss.; 12-31: re-encountered via feed, still 403.
+- status: pending
+
+### https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0-968-f1-to-0-861/
+- title: "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861"
+- domain: ai_engineering
+- first_encountered: 2026-12-31
+- last_encountered: 2026-12-31
+- source_type: commentary
+- reason_class: access_or_license_unclear
+- reason: towardsdatascience.com is allowlisted and its feed confirms this title/author (Sergiu Nistor)/date (30 Dec 2026), but the article page itself returned HTTP 403, so claims can't be traced to source text.
+- surfaced_by: watchlist:towards-data-science (feed)
+- action_needed: retry direct fetch in a future run, or have a human read and confirm the Prolog-vs-RAG F1 comparison directly; review against lens 8 if confirmed; otherwise dismiss.
+- status: pending
+
+### https://blog.google/
+- title: Unauthorized exfiltration from a testing environment (Google model-weights security announcement)
+- domain: ai_engineering
+- first_encountered: 2026-12-31
+- last_encountered: 2026-12-31
+- source_type: primary
+- reason_class: access_or_license_unclear
+- reason: blog.google is not on the egress allowlist; relayed via a Simon Willison quote post (30 Dec 2026) of Helen Toner asking Google to clarify whether model weights were actually stolen, calling the announcement's wording vague.
+- surfaced_by: watchlist:simon-willison
+- action_needed: approve blog.google for the allowlist, or have a human read Google's original announcement and confirm whether weights were exfiltrated and what was disclosed; review against lens 6 if confirmed; otherwise dismiss.
 - status: pending
 
 ### https://arxiv.org/abs/2612.40696

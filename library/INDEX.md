@@ -251,6 +251,13 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-widmer-political-cycles-ai-safety-research | Political Cycles in AI Safety Research | social_science, ai_engineering | accepted | arxiv:2612.46833 |
+| 2026-farronato-designing-consent-data-sharing | Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing | social_science | accepted | arxiv:2612.47146 |
+| 2026-takami-llm-agents-social-structure-audit | When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators | social_science, ai_engineering | accepted | arxiv:2612.46719 |
+| 2026-benmir-world-model-econometrics | World Model Econometrics: With an Application to Yield Curve Pricing | social_science | accepted | arxiv:2612.45496 |
+| 2026-shuai-safe-in-words-not-in-deeds | Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems | ai_engineering | accepted | arxiv:2612.46899 |
+| 2026-yu-histbound-agent-authorization-history | HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents | ai_engineering | accepted | arxiv:2612.45906 |
+| 2026-kansal-single-run-testing-agent-regression | Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong | ai_engineering | accepted | arxiv:2612.45641 |
 | 2026-levyyeyati-age-meets-ai-automation-speed | Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation | social_science | accepted | arxiv:2612.44049 |
 | 2026-eckardt-geiecke-ai-reach-at-work | The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews | social_science | accepted | arxiv:2612.42986 |
 | 2026-lore-kharlapenko-llm-auction-collusion | Inference limits tacit collusion among language-model sellers in a uniform-price auction | social_science | accepted | arxiv:2612.44627 |
