@@ -251,6 +251,17 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-paialunga-context-engineering-changing | Context Engineering Is Changing. Here's What It Means for Data Scientists | ai_engineering | accepted | towardsdatascience.com/context-engineering-is-changing-heres-what-it-means-for-data-scientists |
 | 2026-koch-posztos-grokipedia-political-spectrum | Grokipedia Stretches the US Political Spectrum | social_science | accepted | arxiv:2611.32420 |
 | 2026-hilbert-ai-colonialism-periphery | Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery | social_science | accepted | arxiv:2612.29680 |
+| 2026-castellacci-ai-trust-eu-institutions | AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI | social_science | accepted | arxiv:2612.48529 |
+| 2026-wang-desertsoc-llm-agent-societies | Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents | social_science, ai_engineering | accepted | arxiv:2612.48376 |
+| 2026-huggingface-banyan-agentic-resource-discovery | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | ai_engineering, social_science | accepted | huggingface.co/blog/agentic-resource-discovery |
+| 2026-chen-protoguard-agent-session-types | ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols | ai_engineering | accepted | arxiv:2612.48936 |
+| 2026-mok-catom-coding-agent-metacontrol | Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents | ai_engineering | accepted | arxiv:2612.47866 |
+| 2026-wang-majority-voting-multiagent-structure | Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting | ai_engineering | accepted | arxiv:2612.47592 |
+| 2026-kunst-security-officer-agent-leakage | A security officer agent, unlike forewarning, curbs information leaks without stifling collaboration in agent teams | ai_engineering | accepted | arxiv:2612.48831 |
+| 2026-comparin-task-bound-agent-authentication | Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication | ai_engineering | accepted | arxiv:2612.48473 |
+| 2026-shabani-coding-agent-run-to-run-variance | Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance? | ai_engineering | accepted | arxiv:2612.47484 |
+| 2026-fayyazi-shrug-in-the-log | A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often | ai_engineering | accepted | arxiv:2612.48035 |
+| 2026-grynets-claims-are-not-evidence | Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems | ai_engineering | accepted | arxiv:2612.47646 |
 | 2026-widmer-political-cycles-ai-safety-research | Political Cycles in AI Safety Research | social_science, ai_engineering | accepted | arxiv:2612.46833 |
 | 2026-farronato-designing-consent-data-sharing | Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing | social_science | accepted | arxiv:2612.47146 |
 | 2026-takami-llm-agents-social-structure-audit | When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators | social_science, ai_engineering | accepted | arxiv:2612.46719 |

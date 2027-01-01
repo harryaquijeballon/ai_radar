@@ -502,3 +502,15 @@
 - surfaced_by: open search (AI applied to social-science research / lens 6)
 - action_needed: approve iza.org for the allowlist (a source proposal is already pending), or have a human read and confirm the findings and exact publication date directly; otherwise dismiss.
 - status: pending
+
+### https://docs.iza.org/dp19151.pdf
+- title: Rethinking Economic Foundations in an AI World
+- domain: social_science
+- first_encountered: 2027-01-01
+- last_encountered: 2027-01-01
+- source_type: academic
+- reason_class: access_or_license_unclear
+- reason: iza.org not on the egress allowlist; IZA DP 19151 (Dec 2026) is described by secondary coverage as arguing AI could change economic theory itself, not only economic outcomes; full findings unread, exact day-level date unconfirmed.
+- surfaced_by: open search (economic growth/productivity lens)
+- action_needed: approve iza.org for the allowlist (a source proposal is already pending), or have a human read and confirm the argument and exact publication date directly; otherwise dismiss.
+- status: pending
