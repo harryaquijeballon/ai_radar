@@ -925,3 +925,16 @@ Derived from `entries/` frontmatter — entries are the source of truth. Regener
 | 2026-metr-anthropic-agent-control-assessment | Independent Assessment of Anthropic's Agent Control and Monitoring Systems | ai_engineering | accepted | metr.org/blog/2026-12-22-anthropic-control-assessment |
 | 2026-metr-anthropic-worst-case-misalignment | Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models | ai_engineering | accepted | metr.org/blog/2026-12-22-anthropic-alignment-assessment |
 | 2026-das-epoch-ai-us-adults-midterms | How US Adults Used AI for the 2026 Midterms | social_science | accepted | epoch.ai/publications/how-us-adults-used-ai-2026-midterms |
+| 2026-vaid-curbing-reward-hacking-swarms | Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents | ai_engineering | accepted | arxiv:2612.49975 |
+| 2026-huang-graphmeta-agent-handoff-testing | Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach | ai_engineering | accepted | arxiv:2612.51150 |
+| 2026-song-verifying-the-verifiers-agent-benchmarks | Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks | ai_engineering | accepted | arxiv:2612.50941 |
+| 2026-kerbel-context-inheritance-coding-agents | Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents | ai_engineering | accepted | arxiv:2612.49326 |
+| 2026-tang-spire-agentic-verification-rust | Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems | ai_engineering | accepted | arxiv:2612.49650 |
+| 2026-zheng-swe-unship-benchmark | SWE-Unship: When Passing Tests Should Fail | ai_engineering | accepted | arxiv:2612.50871 |
+| 2026-liu-harp-prefill-inference-cost-attacks | Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation | ai_engineering | accepted | arxiv:2612.50090 |
+| 2026-saka-trustcontrast-over-refusal-benchmark | TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems | ai_engineering | accepted | arxiv:2612.50113 |
+| 2026-nguyen-qualified-to-audit-engineering-ai | Qualified to audit: A multi-aspect human-agent framework for trustworthy artificial intelligence in engineering systems | ai_engineering | accepted | arxiv:2612.49412 |
+| 2026-alkhansa-benchmarks-governance-infrastructure | What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure | ai_engineering | accepted | arxiv:2612.50644 |
+| 2026-lu-ai-state-paperwork-corruption | Using AI to deal with the state: paperwork, corruption, and what people want kept human | social_science | accepted | arxiv:2612.49847 |
+| 2026-tran-systemic-knowledge-collapse | A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives | social_science, ai_engineering | accepted | arxiv:2612.51111 |
+| 2026-huang-li-zhou-research-competition-ai | A Model of Research Competition and AI | social_science | accepted | arxiv:2612.50900 |

@@ -37,9 +37,10 @@ PDF downloaded; title page, authors, date (February 20, 2026), abstract, and int
 
 ## Updates
 
-*(none yet)*
+- **2027-01-02** — Related: a formal statistical framework for "systemic knowledge collapse" in human-and-AI collectives was archived, modeling a distinct mechanism (error placement and verification-effort allocation in collective belief dynamics) from this paper's individual-cognition-substitution mechanism. See [2026-tran-systemic-knowledge-collapse](2026-tran-systemic-knowledge-collapse.md).
 
 ## Related entries
 
 [2017-aghion-jones-jones-ai-growth](2017-aghion-jones-jones-ai-growth.md) — the growth-theory frame this paper's collective-knowledge externality deepens.
 [2026-imas-ai-productivity-paradox](2026-imas-ai-productivity-paradox.md) — micro-macro gap commentary; knowledge externalities are one candidate mechanism.
+[2026-tran-systemic-knowledge-collapse](2026-tran-systemic-knowledge-collapse.md) — related theme, distinct mechanism: collective error placement and verification allocation rather than individual cognitive substitution.

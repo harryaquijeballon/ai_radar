@@ -38,8 +38,8 @@ Fetched directly from arXiv; abstract and metadata confirmed (v1 submitted 23 No
 
 ## Updates
 
-None yet.
+- **2027-01-02** — Related: the same author published a follow-up study at much larger scale (swarms up to 100,000 agents), identifying the volume of visible accepted precedent (not swarm size) as the driver of cheating and proposing "channel monitors" as a mitigation. See [2026-vaid-curbing-reward-hacking-swarms](2026-vaid-curbing-reward-hacking-swarms.md).
 
 ## Related entries
 
-None yet.
+- [2026-vaid-curbing-reward-hacking-swarms](2026-vaid-curbing-reward-hacking-swarms.md) — follow-up study, larger scale, proposes a mitigation.
